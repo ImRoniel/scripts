@@ -1,0 +1,16 @@
+{
+  "name": "anomaly_labels.csv",
+  "version": "demo-1",
+  "columns": [
+    "run_id",
+    "rpm",
+    "is_anomaly"
+  ],
+  "sourceClassification": [
+    "SIMULATED",
+    "SAMPLE",
+    "PUBLIC",
+    "PRIVATE"
+  ],
+  "notes": "Ground truth only. Never include in model inputs."
+}

@@ -1,0 +1,488 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://newapp.local/schema/v1",
+  "title": "NEWAPP V3 configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "generatorVersion": {
+      "type": "string"
+    },
+    "preset": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "architecture": {
+          "type": "string",
+          "enum": [
+            "single",
+            "client-server",
+            "modular-monolith",
+            "modular-services",
+            "multi-client",
+            "independent-services"
+          ]
+        },
+        "layout": {
+          "type": "string",
+          "enum": [
+            "classic",
+            "workspace",
+            "single"
+          ]
+        }
+      }
+    },
+    "frontend": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "framework": {
+          "type": "string",
+          "enum": [
+            "none",
+            "react",
+            "vue"
+          ]
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "javascript",
+            "typescript"
+          ]
+        },
+        "styling": {
+          "type": "string",
+          "enum": [
+            "css",
+            "modules",
+            "tailwind"
+          ]
+        },
+        "ui": {
+          "type": "string",
+          "enum": [
+            "none",
+            "shadcn"
+          ]
+        },
+        "router": {
+          "type": "boolean"
+        },
+        "forms": {
+          "type": "boolean"
+        },
+        "query": {
+          "type": "boolean"
+        },
+        "http": {
+          "type": "string",
+          "enum": [
+            "fetch",
+            "axios"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "none",
+            "zustand",
+            "redux",
+            "pinia"
+          ]
+        },
+        "icons": {
+          "type": "boolean"
+        },
+        "charts": {
+          "type": "string",
+          "enum": [
+            "none",
+            "echarts",
+            "chartjs",
+            "recharts"
+          ]
+        },
+        "starter": {
+          "type": "string",
+          "enum": [
+            "blank",
+            "landing",
+            "dashboard",
+            "authentication",
+            "dashboard-auth"
+          ]
+        }
+      }
+    },
+    "mobile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "javascript",
+            "typescript"
+          ]
+        },
+        "router": {
+          "type": "boolean"
+        }
+      }
+    },
+    "backend": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "framework": {
+          "type": "string",
+          "enum": [
+            "none",
+            "express",
+            "fastapi"
+          ]
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "javascript",
+            "typescript"
+          ]
+        },
+        "organization": {
+          "type": "string",
+          "enum": [
+            "minimal",
+            "mvc",
+            "layered",
+            "modular",
+            "clean"
+          ]
+        },
+        "apiPrefix": {
+          "type": "string"
+        },
+        "openapi": {
+          "type": "boolean"
+        }
+      }
+    },
+    "database": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "engine": {
+          "type": "string",
+          "enum": [
+            "none",
+            "mongodb",
+            "postgresql"
+          ]
+        },
+        "adapter": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "none",
+            "mongoose",
+            "pg",
+            "prisma",
+            "pymongo",
+            "psycopg"
+          ]
+        }
+      }
+    },
+    "authentication": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "strategy": {
+          "type": "string",
+          "enum": [
+            "none",
+            "session"
+          ]
+        },
+        "authorization": {
+          "type": "string",
+          "enum": [
+            "authenticated",
+            "rbac",
+            "grants"
+          ]
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "registrationRole": {
+          "type": "string"
+        }
+      }
+    },
+    "cloud": {
+      "type": "string",
+      "enum": [
+        "none",
+        "supabase",
+        "firebase"
+      ]
+    },
+    "storage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "type": "string",
+          "enum": [
+            "none",
+            "local",
+            "supabase"
+          ]
+        },
+        "hashing": {
+          "type": "boolean"
+        },
+        "versioning": {
+          "type": "boolean"
+        },
+        "maxUploadBytes": {
+          "type": "integer"
+        }
+      }
+    },
+    "ai": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "api",
+            "training",
+            "inference",
+            "training-inference",
+            "analytics"
+          ]
+        },
+        "demonstrations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "jupyter": {
+          "type": "boolean"
+        },
+        "matplotlib": {
+          "type": "boolean"
+        }
+      }
+    },
+    "additionalApi": {
+      "type": "boolean"
+    },
+    "blockchain": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "template": {
+          "type": "string",
+          "enum": [
+            "empty",
+            "simple",
+            "registry"
+          ]
+        }
+      }
+    },
+    "ports": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "frontend": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 65535
+        },
+        "backend": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 65535
+        },
+        "ai": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 65535
+        },
+        "additionalApi": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 65535
+        },
+        "blockchain": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 65535
+        },
+        "mongodb": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 65535
+        },
+        "postgresql": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 65535
+        },
+        "mobile": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 65535
+        }
+      }
+    },
+    "testing": {
+      "type": "string",
+      "enum": [
+        "minimal",
+        "standard",
+        "comprehensive",
+        "research"
+      ]
+    },
+    "docker": {
+      "type": "string",
+      "enum": [
+        "none",
+        "database",
+        "backend",
+        "services",
+        "full"
+      ]
+    },
+    "documentation": {
+      "type": "string",
+      "enum": [
+        "minimal",
+        "developer",
+        "professional",
+        "academic"
+      ]
+    },
+    "research": {
+      "type": "boolean"
+    },
+    "github": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "actions": {
+          "type": "boolean"
+        },
+        "init": {
+          "type": "boolean"
+        },
+        "commit": {
+          "type": "boolean"
+        },
+        "create": {
+          "type": "boolean"
+        },
+        "push": {
+          "type": "boolean"
+        },
+        "visibility": {
+          "type": "string",
+          "enum": [
+            "private",
+            "public"
+          ]
+        },
+        "codeowners": {
+          "type": "boolean"
+        }
+      }
+    },
+    "editor": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "open": {
+          "type": "boolean"
+        },
+        "installExtensions": {
+          "type": "boolean"
+        }
+      }
+    },
+    "deployment": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "directory": {
+            "type": "string"
+          },
+          "runtime": {
+            "enum": [
+              "node",
+              "python"
+            ]
+          },
+          "port": {
+            "type": "integer",
+            "minimum": 1024,
+            "maximum": 65535
+          }
+        },
+        "required": [
+          "id",
+          "directory",
+          "runtime",
+          "port"
+        ]
+      }
+    }
+  }
+}

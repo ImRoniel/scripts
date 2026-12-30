@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "preset": "python-api",
+  "project": {
+    "architecture": "single"
+  },
+  "backend": {
+    "framework": "fastapi"
+  },
+  "testing": "standard"
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "preset": "cross-platform",
+  "project": {
+    "architecture": "multi-client"
+  },
+  "frontend": {
+    "framework": "react",
+    "language": "typescript"
+  },
+  "mobile": {
+    "enabled": true,
+    "language": "typescript"
+  },
+  "backend": {
+    "framework": "express"
+  },
+  "database": {
+    "engine": "mongodb"
+  }
+}

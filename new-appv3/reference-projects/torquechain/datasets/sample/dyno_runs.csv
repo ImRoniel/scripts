@@ -1,0 +1,2 @@
+run_id,vehicle_id,configuration_id,group_id,data_source,measurement_basis,correction_standard,test_conditions,dataset_version
+sample-001,synthetic-vehicle,synthetic-001,synthetic-family,SIMULATED,engine,synthetic,controlled formula,demo-1

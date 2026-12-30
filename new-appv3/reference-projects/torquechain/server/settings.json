@@ -1,0 +1,19 @@
+{
+  "authentication": {
+    "strategy": "session",
+    "authorization": "grants",
+    "roles": [
+      "OWNER",
+      "TUNER",
+      "MECHANIC",
+      "ADMIN"
+    ],
+    "registrationRole": "OWNER"
+  },
+  "storage": {
+    "provider": "supabase",
+    "hashing": true,
+    "versioning": true,
+    "maxUploadBytes": 5242880
+  }
+}

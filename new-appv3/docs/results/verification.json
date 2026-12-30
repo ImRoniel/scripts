@@ -1,0 +1,156 @@
+[
+  {
+    "testIdentifier": "SHELL-01",
+    "configurationIdentifier": "generator",
+    "description": "Bash syntax of modular and standalone launchers",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/SHELL-01.log"
+  },
+  {
+    "testIdentifier": "SHELL-02",
+    "configurationIdentifier": "generator",
+    "description": "ShellCheck diagnostics",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/SHELL-02.log"
+  },
+  {
+    "testIdentifier": "DIST-01",
+    "configurationIdentifier": "generator",
+    "description": "Reproducible standalone archive",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/DIST-01.log"
+  },
+  {
+    "testIdentifier": "BROWSER-01",
+    "configurationIdentifier": "torquechain",
+    "description": "Chromium dashboard chart and responsive layout",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/BROWSER-01.log"
+  },
+  {
+    "testIdentifier": "AI-TRAIN",
+    "configurationIdentifier": "torquechain",
+    "description": "Reproducible synthetic training",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/AI-TRAIN.log"
+  },
+  {
+    "testIdentifier": "AI-EVALUATE",
+    "configurationIdentifier": "torquechain",
+    "description": "Grouped held-out synthetic evaluation",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/AI-EVALUATE.log"
+  },
+  {
+    "testIdentifier": "CHAIN-01",
+    "configurationIdentifier": "torquechain",
+    "description": "Compilation and live local registrar tests",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/CHAIN-01.log"
+  },
+  {
+    "testIdentifier": "DB-MONGO",
+    "configurationIdentifier": "torquechain",
+    "description": "Live dedicated MongoDB integration tests",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/DB-MONGO.log"
+  },
+  {
+    "testIdentifier": "DB-POSTGRES",
+    "configurationIdentifier": "torquechain",
+    "description": "Live dedicated pg integration tests",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/DB-POSTGRES.log"
+  },
+  {
+    "testIdentifier": "DB-PYMONGO",
+    "configurationIdentifier": "torquechain",
+    "description": "Live PyMongo integration tests",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/DB-PYMONGO.log"
+  },
+  {
+    "testIdentifier": "DB-PSYCOPG",
+    "configurationIdentifier": "torquechain",
+    "description": "Live Psycopg integration tests",
+    "expectedOutcome": "Exit status 0",
+    "actualOutcome": "Exit 0",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution",
+    "logfile": ".work/DB-PSYCOPG.log"
+  }
+]

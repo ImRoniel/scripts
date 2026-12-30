@@ -1,0 +1,56 @@
+[
+  {
+    "number": 1,
+    "title": "Sprint 1",
+    "weeks": [
+      1,
+      2
+    ],
+    "storyPoints": 42
+  },
+  {
+    "number": 2,
+    "title": "Sprint 2",
+    "weeks": [
+      3,
+      4
+    ],
+    "storyPoints": 49
+  },
+  {
+    "number": 3,
+    "title": "Sprint 3",
+    "weeks": [
+      5,
+      6
+    ],
+    "storyPoints": 47
+  },
+  {
+    "number": 4,
+    "title": "Sprint 4",
+    "weeks": [
+      7,
+      8
+    ],
+    "storyPoints": 47
+  },
+  {
+    "number": 5,
+    "title": "Sprint 5",
+    "weeks": [
+      9,
+      10
+    ],
+    "storyPoints": 48
+  },
+  {
+    "number": 6,
+    "title": "Sprint 6",
+    "weeks": [
+      11,
+      12
+    ],
+    "storyPoints": 52
+  }
+]

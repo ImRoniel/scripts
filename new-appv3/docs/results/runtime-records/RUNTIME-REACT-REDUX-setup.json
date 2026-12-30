@@ -1,0 +1,16 @@
+{
+  "testIdentifier": "RUNTIME-REACT-REDUX-setup",
+  "configurationIdentifier": "REACT-REDUX",
+  "description": "React Redux chart and Axios",
+  "task": "setup",
+  "expectedOutcome": "Exit status 0 with real installed dependencies",
+  "actualOutcome": "Exit 0; ",
+  "executionStatus": "PASS",
+  "dependencyVersions": {
+    "node": "v22.23.3",
+    "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+  },
+  "failureReason": null,
+  "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+  "logfile": ".work/runtime/REACT-REDUX-setup.log"
+}

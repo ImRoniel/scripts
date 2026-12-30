@@ -1,0 +1,674 @@
+{
+  "test:front": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "client"
+      }
+    ],
+    "concurrent": false
+  },
+  "check:front": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "client"
+      }
+    ],
+    "concurrent": false
+  },
+  "dev:front": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "directory": "client"
+      }
+    ],
+    "concurrent": true
+  },
+  "test:back": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "server"
+      }
+    ],
+    "concurrent": false
+  },
+  "check:back": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "server"
+      }
+    ],
+    "concurrent": false
+  },
+  "dev:back": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "directory": "server"
+      }
+    ],
+    "concurrent": true
+  },
+  "db:seed": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "db:seed"
+        ],
+        "directory": "server"
+      }
+    ],
+    "concurrent": false
+  },
+  "test:ai": {
+    "steps": [
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "pytest",
+          "-q"
+        ],
+        "directory": "ai-service"
+      }
+    ],
+    "concurrent": false
+  },
+  "check:ai": {
+    "steps": [
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "ruff",
+          "check",
+          "."
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "pytest",
+          "-q"
+        ],
+        "directory": "ai-service"
+      }
+    ],
+    "concurrent": false
+  },
+  "dev:ai": {
+    "steps": [
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "dev.py"
+        ],
+        "directory": "ai-service"
+      }
+    ],
+    "concurrent": true
+  },
+  "ai:train": {
+    "steps": [
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "training.train"
+        ],
+        "directory": "ai-service"
+      }
+    ],
+    "concurrent": false
+  },
+  "ai:evaluate": {
+    "steps": [
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "evaluation.evaluate"
+        ],
+        "directory": "ai-service"
+      }
+    ],
+    "concurrent": false
+  },
+  "test:chain": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "check:chain": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "blockchain"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "dev:chain": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": true
+  },
+  "chain:compile": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "compile"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "chain:deploy": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "deploy"
+        ],
+        "directory": "blockchain"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "sync-abi"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "dev": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "dev.py"
+        ],
+        "directory": "ai-service"
+      }
+    ],
+    "concurrent": true
+  },
+  "dev:all": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "dev.py"
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": true
+  },
+  "build": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "lint": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "ruff",
+          "check",
+          "."
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "test": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "pytest",
+          "-q"
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "check": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "ruff",
+          "check",
+          "."
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "blockchain"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "blockchain"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "pytest",
+          "-q"
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "verify": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "ruff",
+          "check",
+          "."
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "directory": "blockchain"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "directory": "blockchain"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "pytest",
+          "-q"
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "run",
+          "test"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  },
+  "security": {
+    "steps": [
+      {
+        "command": "npm",
+        "args": [
+          "audit",
+          "--audit-level=high"
+        ]
+      },
+      {
+        "command": "npm",
+        "args": [
+          "audit",
+          "--audit-level=high"
+        ],
+        "directory": "client"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "audit",
+          "--audit-level=high"
+        ],
+        "directory": "server"
+      },
+      {
+        "command": ".venv/bin/python",
+        "args": [
+          "-m",
+          "pip_audit",
+          "-r",
+          "requirements.txt"
+        ],
+        "directory": "ai-service"
+      },
+      {
+        "command": "npm",
+        "args": [
+          "audit",
+          "--audit-level=high"
+        ],
+        "directory": "blockchain"
+      }
+    ],
+    "concurrent": false
+  }
+}

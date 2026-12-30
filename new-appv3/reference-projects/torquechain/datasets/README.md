@@ -1,0 +1,3 @@
+# Research datasets
+
+All supplied rows are controlled synthetic fixtures, not measured vehicle data. Dataset schemas are versioned in schemas/. Regenerate independent simulated groups with `python3 datasets/simulated/generate.py`. Keep anomaly labels separate from feature inputs. Split related vehicle/run families before fitting preprocessing or models: 60% train, 20% validation, 20% test. Never compare wheel and engine measurements or incompatible correction standards without explicit normalization. Keep private data and identifiable documents in ignored private/ outside the public repository. No research datasets are downloaded automatically.

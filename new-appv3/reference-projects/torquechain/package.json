@@ -1,0 +1,44 @@
+{
+  "name": "torquechain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.18.0 || >=24.0.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "format": "prettier --write .",
+    "test:front": "node scripts/tasks.mjs test:front",
+    "check:front": "node scripts/tasks.mjs check:front",
+    "dev:front": "node scripts/tasks.mjs dev:front",
+    "test:back": "node scripts/tasks.mjs test:back",
+    "check:back": "node scripts/tasks.mjs check:back",
+    "dev:back": "node scripts/tasks.mjs dev:back",
+    "db:seed": "node scripts/tasks.mjs db:seed",
+    "test:ai": "node scripts/tasks.mjs test:ai",
+    "check:ai": "node scripts/tasks.mjs check:ai",
+    "dev:ai": "node scripts/tasks.mjs dev:ai",
+    "ai:train": "node scripts/tasks.mjs ai:train",
+    "ai:evaluate": "node scripts/tasks.mjs ai:evaluate",
+    "test:chain": "node scripts/tasks.mjs test:chain",
+    "check:chain": "node scripts/tasks.mjs check:chain",
+    "dev:chain": "node scripts/tasks.mjs dev:chain",
+    "chain:compile": "node scripts/tasks.mjs chain:compile",
+    "chain:deploy": "node scripts/tasks.mjs chain:deploy",
+    "dev": "node scripts/tasks.mjs dev",
+    "dev:all": "node scripts/tasks.mjs dev:all",
+    "build": "node scripts/tasks.mjs build",
+    "lint": "node scripts/tasks.mjs lint",
+    "test": "node scripts/tasks.mjs test",
+    "check": "node scripts/tasks.mjs check",
+    "verify": "node scripts/tasks.mjs verify",
+    "security": "node scripts/tasks.mjs security",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3",
+    "@playwright/test": "1.66.1"
+  }
+}

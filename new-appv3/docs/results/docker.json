@@ -1,0 +1,74 @@
+[
+  {
+    "testIdentifier": "DOCKER-01",
+    "configurationIdentifier": "torquechain-docker",
+    "description": "Validate selected multi-service Compose",
+    "expectedOutcome": "Real isolated containers build, become healthy and communicate",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "images": [
+        "node:24-slim",
+        "python:3.13-slim",
+        "mongo:8"
+      ]
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live Docker containers, isolated named project and disposable test volumes"
+  },
+  {
+    "testIdentifier": "DOCKER-02",
+    "configurationIdentifier": "torquechain-docker",
+    "description": "Build generated API, AI and chain images",
+    "expectedOutcome": "Real isolated containers build, become healthy and communicate",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "images": [
+        "node:24-slim",
+        "python:3.13-slim",
+        "mongo:8"
+      ]
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live Docker containers, isolated named project and disposable test volumes"
+  },
+  {
+    "testIdentifier": "DOCKER-03",
+    "configurationIdentifier": "torquechain-docker",
+    "description": "Start and wait for actual container health",
+    "expectedOutcome": "Real isolated containers build, become healthy and communicate",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "images": [
+        "node:24-slim",
+        "python:3.13-slim",
+        "mongo:8"
+      ]
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live Docker containers, isolated named project and disposable test volumes"
+  },
+  {
+    "testIdentifier": "DOCKER-04",
+    "configurationIdentifier": "torquechain-docker",
+    "description": "API reaches MongoDB, AI and chain by service DNS",
+    "expectedOutcome": "Real isolated containers build, become healthy and communicate",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "images": [
+        "node:24-slim",
+        "python:3.13-slim",
+        "mongo:8"
+      ]
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live Docker containers, isolated named project and disposable test volumes"
+  }
+]

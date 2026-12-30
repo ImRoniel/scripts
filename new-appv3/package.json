@@ -1,0 +1,14 @@
+{
+  "name": "newapp-generator",
+  "version": "3.0.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:matrix": "node tests/matrix.mjs",
+    "test:runtime": "node tests/runtime.mjs",
+    "build": "node scripts/build-release.mjs",
+    "registry": "node scripts/build-registry.mjs",
+    "extract": "python3 scripts/extract-master.py baseline/TorqueChain-Master.docx templates/torquechain/project-management"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "scope": "Exhaustive enumerated legacy/service topology dimensions only; not the entire V3 configuration space",
+  "dimensions": {
+    "frontend": [
+      "none",
+      "react",
+      "vue"
+    ],
+    "language": [
+      "javascript",
+      "typescript"
+    ],
+    "styling": [
+      "css",
+      "tailwind"
+    ],
+    "mobile": [
+      false,
+      true
+    ],
+    "backend": [
+      "none",
+      "express",
+      "fastapi"
+    ],
+    "database": [
+      "none",
+      "mongodb",
+      "postgresql"
+    ],
+    "prisma": [
+      false,
+      true
+    ],
+    "cloud": [
+      "none",
+      "supabase",
+      "firebase"
+    ],
+    "additionalApi": [
+      false,
+      true
+    ],
+    "ai": [
+      false,
+      true
+    ],
+    "blockchain": [
+      false,
+      true
+    ]
+  },
+  "valid": 3582,
+  "invalid": 6786,
+  "deduplicatedIdenticalNormalizedConfigurations": 0,
+  "validated": 3582,
+  "generated": 3582,
+  "installed": 0,
+  "runtimeTested": 0,
+  "totalFullV3Configurations": null,
+  "unexecutedFullDimensions": [
+    "project.architecture",
+    "project.layout",
+    "frontend.ui",
+    "frontend.http",
+    "frontend.state",
+    "frontend.charts",
+    "frontend.starter",
+    "backend.language",
+    "backend.organization",
+    "mobile.language",
+    "database.adapter",
+    "authentication.strategy",
+    "authentication.authorization",
+    "storage.provider",
+    "ai.type",
+    "blockchain.template",
+    "testing",
+    "docker",
+    "documentation",
+    "github.visibility"
+  ],
+  "fullEnumeration": "node tests/exhaustive.mjs --mode plan --resume",
+  "failedGeneration": 0
+}

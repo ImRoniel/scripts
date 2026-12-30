@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "generatorVersion": "3.0.0-alpha.1",
+  "preset": "torquechain",
+  "project": {
+    "name": "torquechain",
+    "description": "TorqueChain: A Blockchain-Based Automotive Modification Tracking and AI Performance Analytics System",
+    "architecture": "modular-services",
+    "layout": "classic"
+  },
+  "frontend": {
+    "framework": "react",
+    "language": "typescript",
+    "styling": "tailwind",
+    "ui": "shadcn",
+    "router": true,
+    "forms": true,
+    "query": true,
+    "http": "fetch",
+    "state": "none",
+    "icons": true,
+    "charts": "echarts",
+    "starter": "dashboard-auth"
+  },
+  "mobile": {
+    "enabled": false,
+    "language": "javascript",
+    "router": false
+  },
+  "backend": {
+    "framework": "express",
+    "language": "typescript",
+    "organization": "modular",
+    "apiPrefix": "/api/v1",
+    "openapi": true
+  },
+  "database": {
+    "engine": "mongodb",
+    "adapter": "mongoose"
+  },
+  "authentication": {
+    "strategy": "session",
+    "authorization": "grants",
+    "roles": [
+      "OWNER",
+      "TUNER",
+      "MECHANIC",
+      "ADMIN"
+    ],
+    "registrationRole": "OWNER"
+  },
+  "cloud": "none",
+  "storage": {
+    "provider": "supabase",
+    "hashing": true,
+    "versioning": true,
+    "maxUploadBytes": 5242880
+  },
+  "ai": {
+    "enabled": true,
+    "type": "training-inference",
+    "demonstrations": [
+      "anomaly",
+      "regression",
+      "baseline"
+    ],
+    "jupyter": false,
+    "matplotlib": false
+  },
+  "additionalApi": false,
+  "blockchain": {
+    "enabled": true,
+    "template": "registry"
+  },
+  "ports": {
+    "frontend": 5173,
+    "backend": 5000,
+    "ai": 8000,
+    "additionalApi": 8001,
+    "blockchain": 8545,
+    "mongodb": 27017,
+    "postgresql": 5432,
+    "mobile": 8081
+  },
+  "testing": "research",
+  "docker": "services",
+  "documentation": "academic",
+  "research": true,
+  "github": {
+    "actions": true,
+    "init": false,
+    "commit": false,
+    "create": false,
+    "push": false,
+    "visibility": "private",
+    "codeowners": false
+  },
+  "editor": {
+    "open": false,
+    "installExtensions": false
+  },
+  "deployment": [
+    "vercel",
+    "api",
+    "ai",
+    "atlas",
+    "supabase"
+  ],
+  "services": [
+    {
+      "id": "front",
+      "directory": "client",
+      "runtime": "node",
+      "port": 5173
+    },
+    {
+      "id": "back",
+      "directory": "server",
+      "runtime": "node",
+      "port": 5000
+    },
+    {
+      "id": "ai",
+      "directory": "ai-service",
+      "runtime": "python",
+      "port": 8000
+    },
+    {
+      "id": "chain",
+      "directory": "blockchain",
+      "runtime": "node",
+      "port": 8545
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "testIdentifier": "DIST-02",
+    "configurationIdentifier": "generator",
+    "description": "Reproducible clean source archive and extracted TorqueChain generation",
+    "expectedOutcome": "Byte-identical archives; no dependencies, local secrets or private master; extracted CLI generates complete source",
+    "actualOutcome": "Two source builds are byte-identical; exclusions, checksums, extracted CLI and TorqueChain resources pass",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real archive creation, extraction and CLI generation; no dependency installation or publishing"
+  }
+]

@@ -1,0 +1,2338 @@
+[
+  {
+    "testIdentifier": "RUNTIME-CLEAN-TS-check",
+    "configurationIdentifier": "CLEAN-TS",
+    "description": "Clean TypeScript backend",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/CLEAN-TS-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-CLEAN-TS-setup",
+    "configurationIdentifier": "CLEAN-TS",
+    "description": "Clean TypeScript backend",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/CLEAN-TS-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-EXPO-ROUTER-check",
+    "configurationIdentifier": "EXPO-ROUTER",
+    "description": "Expo Router TypeScript",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/EXPO-ROUTER-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-EXPO-ROUTER-setup",
+    "configurationIdentifier": "EXPO-ROUTER",
+    "description": "Expo Router TypeScript",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/EXPO-ROUTER-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-JS-AUTH-check",
+    "configurationIdentifier": "JS-AUTH",
+    "description": "JavaScript sessions and storage",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/JS-AUTH-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-JS-AUTH-setup",
+    "configurationIdentifier": "JS-AUTH",
+    "description": "JavaScript sessions and storage",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/JS-AUTH-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-LAYERED-JS-check",
+    "configurationIdentifier": "LAYERED-JS",
+    "description": "Layered JavaScript backend",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/LAYERED-JS-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-LAYERED-JS-setup",
+    "configurationIdentifier": "LAYERED-JS",
+    "description": "Layered JavaScript backend",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/LAYERED-JS-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-MULTI-API-check",
+    "configurationIdentifier": "MULTI-API",
+    "description": "Express and independent FastAPI",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/MULTI-API-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-MULTI-API-setup",
+    "configurationIdentifier": "MULTI-API",
+    "description": "Express and independent FastAPI",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/MULTI-API-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-15e27710d1be2a08-check",
+    "configurationIdentifier": "PAIR-15e27710d1be2a08",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-15e27710d1be2a08-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-15e27710d1be2a08-setup",
+    "configurationIdentifier": "PAIR-15e27710d1be2a08",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-15e27710d1be2a08-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-18fa1055e815baf3-check",
+    "configurationIdentifier": "PAIR-18fa1055e815baf3",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-18fa1055e815baf3-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-18fa1055e815baf3-setup",
+    "configurationIdentifier": "PAIR-18fa1055e815baf3",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-18fa1055e815baf3-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-986812cb21caa076-check",
+    "configurationIdentifier": "PAIR-986812cb21caa076",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-986812cb21caa076-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-986812cb21caa076-setup",
+    "configurationIdentifier": "PAIR-986812cb21caa076",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-986812cb21caa076-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-9ba0a099d4183e08-check",
+    "configurationIdentifier": "PAIR-9ba0a099d4183e08",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-9ba0a099d4183e08-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-9ba0a099d4183e08-setup",
+    "configurationIdentifier": "PAIR-9ba0a099d4183e08",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-9ba0a099d4183e08-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-a150e6ceb7933e64-check",
+    "configurationIdentifier": "PAIR-a150e6ceb7933e64",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-a150e6ceb7933e64-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-a150e6ceb7933e64-setup",
+    "configurationIdentifier": "PAIR-a150e6ceb7933e64",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-a150e6ceb7933e64-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-b27a555718163af7-check",
+    "configurationIdentifier": "PAIR-b27a555718163af7",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-b27a555718163af7-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-b27a555718163af7-setup",
+    "configurationIdentifier": "PAIR-b27a555718163af7",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-b27a555718163af7-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-b38ea21ad3427e81-check",
+    "configurationIdentifier": "PAIR-b38ea21ad3427e81",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-b38ea21ad3427e81-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-b38ea21ad3427e81-setup",
+    "configurationIdentifier": "PAIR-b38ea21ad3427e81",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-b38ea21ad3427e81-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-e02303cc00e24a76-check",
+    "configurationIdentifier": "PAIR-e02303cc00e24a76",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-e02303cc00e24a76-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PAIR-e02303cc00e24a76-setup",
+    "configurationIdentifier": "PAIR-e02303cc00e24a76",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PAIR-e02303cc00e24a76-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-ai-application-check",
+    "configurationIdentifier": "PRESET-ai-application",
+    "description": "Preset ai-application",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-ai-application-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-ai-application-setup",
+    "configurationIdentifier": "PRESET-ai-application",
+    "description": "Preset ai-application",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-ai-application-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-blockchain-application-check",
+    "configurationIdentifier": "PRESET-blockchain-application",
+    "description": "Preset blockchain-application",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-blockchain-application-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-blockchain-application-setup",
+    "configurationIdentifier": "PRESET-blockchain-application",
+    "description": "Preset blockchain-application",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-blockchain-application-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-cross-platform-check",
+    "configurationIdentifier": "PRESET-cross-platform",
+    "description": "Preset cross-platform",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-cross-platform-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-cross-platform-setup",
+    "configurationIdentifier": "PRESET-cross-platform",
+    "description": "Preset cross-platform",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-cross-platform-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-enterprise-check",
+    "configurationIdentifier": "PRESET-enterprise",
+    "description": "Preset enterprise",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-enterprise-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-enterprise-setup",
+    "configurationIdentifier": "PRESET-enterprise",
+    "description": "Preset enterprise",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-enterprise-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-mern-check",
+    "configurationIdentifier": "PRESET-mern",
+    "description": "Preset mern",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-mern-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-mern-setup",
+    "configurationIdentifier": "PRESET-mern",
+    "description": "Preset mern",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-mern-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-minimal-web-check",
+    "configurationIdentifier": "PRESET-minimal-web",
+    "description": "Preset minimal-web",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-minimal-web-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-minimal-web-setup",
+    "configurationIdentifier": "PRESET-minimal-web",
+    "description": "Preset minimal-web",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-minimal-web-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-mobile-application-check",
+    "configurationIdentifier": "PRESET-mobile-application",
+    "description": "Preset mobile-application",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-mobile-application-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-mobile-application-setup",
+    "configurationIdentifier": "PRESET-mobile-application",
+    "description": "Preset mobile-application",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-mobile-application-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-modern-react-check",
+    "configurationIdentifier": "PRESET-modern-react",
+    "description": "Preset modern-react",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-modern-react-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-modern-react-setup",
+    "configurationIdentifier": "PRESET-modern-react",
+    "description": "Preset modern-react",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-modern-react-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-pern-check",
+    "configurationIdentifier": "PRESET-pern",
+    "description": "Preset pern",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-pern-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-pern-setup",
+    "configurationIdentifier": "PRESET-pern",
+    "description": "Preset pern",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-pern-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-python-api-check",
+    "configurationIdentifier": "PRESET-python-api",
+    "description": "Preset python-api",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-python-api-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-python-api-setup",
+    "configurationIdentifier": "PRESET-python-api",
+    "description": "Preset python-api",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-python-api-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-research-application-check",
+    "configurationIdentifier": "PRESET-research-application",
+    "description": "Preset research-application",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-research-application-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-research-application-setup",
+    "configurationIdentifier": "PRESET-research-application",
+    "description": "Preset research-application",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-research-application-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-torquechain-check",
+    "configurationIdentifier": "PRESET-torquechain",
+    "description": "Preset torquechain",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-torquechain-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-torquechain-setup",
+    "configurationIdentifier": "PRESET-torquechain",
+    "description": "Preset torquechain",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-torquechain-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-vue-application-check",
+    "configurationIdentifier": "PRESET-vue-application",
+    "description": "Preset vue-application",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-vue-application-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRESET-vue-application-setup",
+    "configurationIdentifier": "PRESET-vue-application",
+    "description": "Preset vue-application",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRESET-vue-application-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRISMA-TS-check",
+    "configurationIdentifier": "PRISMA-TS",
+    "description": "Prisma TypeScript",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRISMA-TS-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-PRISMA-TS-setup",
+    "configurationIdentifier": "PRISMA-TS",
+    "description": "Prisma TypeScript",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/PRISMA-TS-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-REACT-REDUX-check",
+    "configurationIdentifier": "REACT-REDUX",
+    "description": "React Redux chart and Axios",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/REACT-REDUX-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-REACT-REDUX-setup",
+    "configurationIdentifier": "REACT-REDUX",
+    "description": "React Redux chart and Axios",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/REACT-REDUX-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-REACT-ZUSTAND-check",
+    "configurationIdentifier": "REACT-ZUSTAND",
+    "description": "React Zustand CSS modules",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/REACT-ZUSTAND-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-REACT-ZUSTAND-setup",
+    "configurationIdentifier": "REACT-ZUSTAND",
+    "description": "React Zustand CSS modules",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/REACT-ZUSTAND-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-001-check",
+    "configurationIdentifier": "V2-001",
+    "description": "React only",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-001-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-001-setup",
+    "configurationIdentifier": "V2-001",
+    "description": "React only",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-001-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-002-check",
+    "configurationIdentifier": "V2-002",
+    "description": "Vue only",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-002-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-002-setup",
+    "configurationIdentifier": "V2-002",
+    "description": "Vue only",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-002-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-003-check",
+    "configurationIdentifier": "V2-003",
+    "description": "React JavaScript",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-003-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-003-setup",
+    "configurationIdentifier": "V2-003",
+    "description": "React JavaScript",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-003-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-004-check",
+    "configurationIdentifier": "V2-004",
+    "description": "React TypeScript",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-004-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-004-setup",
+    "configurationIdentifier": "V2-004",
+    "description": "React TypeScript",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-004-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-005-check",
+    "configurationIdentifier": "V2-005",
+    "description": "Vue JavaScript",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-005-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-005-setup",
+    "configurationIdentifier": "V2-005",
+    "description": "Vue JavaScript",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-005-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-006-check",
+    "configurationIdentifier": "V2-006",
+    "description": "Vue TypeScript",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-006-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-006-setup",
+    "configurationIdentifier": "V2-006",
+    "description": "Vue TypeScript",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-006-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-007-check",
+    "configurationIdentifier": "V2-007",
+    "description": "React Tailwind",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-007-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-007-setup",
+    "configurationIdentifier": "V2-007",
+    "description": "React Tailwind",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-007-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-008-check",
+    "configurationIdentifier": "V2-008",
+    "description": "Vue Tailwind",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-008-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-008-setup",
+    "configurationIdentifier": "V2-008",
+    "description": "Vue Tailwind",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-008-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-009-check",
+    "configurationIdentifier": "V2-009",
+    "description": "Expo only",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-009-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-009-setup",
+    "configurationIdentifier": "V2-009",
+    "description": "Expo only",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-009-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-010-check",
+    "configurationIdentifier": "V2-010",
+    "description": "React and Expo",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-010-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-010-setup",
+    "configurationIdentifier": "V2-010",
+    "description": "React and Expo",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-010-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-011-check",
+    "configurationIdentifier": "V2-011",
+    "description": "Vue and Expo",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-011-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-011-setup",
+    "configurationIdentifier": "V2-011",
+    "description": "Vue and Expo",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-011-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-012-check",
+    "configurationIdentifier": "V2-012",
+    "description": "Express only",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-012-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-012-setup",
+    "configurationIdentifier": "V2-012",
+    "description": "Express only",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-012-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-013-check",
+    "configurationIdentifier": "V2-013",
+    "description": "FastAPI only",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-013-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-013-setup",
+    "configurationIdentifier": "V2-013",
+    "description": "FastAPI only",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-013-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-014-check",
+    "configurationIdentifier": "V2-014",
+    "description": "Express MongoDB",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-014-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-014-setup",
+    "configurationIdentifier": "V2-014",
+    "description": "Express MongoDB",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-014-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-015-check",
+    "configurationIdentifier": "V2-015",
+    "description": "Express PostgreSQL pg",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-015-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-015-setup",
+    "configurationIdentifier": "V2-015",
+    "description": "Express PostgreSQL pg",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-015-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-016-check",
+    "configurationIdentifier": "V2-016",
+    "description": "Express PostgreSQL Prisma",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-016-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-016-setup",
+    "configurationIdentifier": "V2-016",
+    "description": "Express PostgreSQL Prisma",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-016-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-017-check",
+    "configurationIdentifier": "V2-017",
+    "description": "FastAPI MongoDB",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-017-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-017-setup",
+    "configurationIdentifier": "V2-017",
+    "description": "FastAPI MongoDB",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-017-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-018-check",
+    "configurationIdentifier": "V2-018",
+    "description": "FastAPI PostgreSQL",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-018-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-018-setup",
+    "configurationIdentifier": "V2-018",
+    "description": "FastAPI PostgreSQL",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-018-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-019-check",
+    "configurationIdentifier": "V2-019",
+    "description": "React Express MongoDB",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-019-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-019-setup",
+    "configurationIdentifier": "V2-019",
+    "description": "React Express MongoDB",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-019-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-020-check",
+    "configurationIdentifier": "V2-020",
+    "description": "React Express PostgreSQL",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-020-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-020-setup",
+    "configurationIdentifier": "V2-020",
+    "description": "React Express PostgreSQL",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-020-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-021-check",
+    "configurationIdentifier": "V2-021",
+    "description": "React FastAPI MongoDB",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-021-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-021-setup",
+    "configurationIdentifier": "V2-021",
+    "description": "React FastAPI MongoDB",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-021-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-022-check",
+    "configurationIdentifier": "V2-022",
+    "description": "React FastAPI PostgreSQL",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-022-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-022-setup",
+    "configurationIdentifier": "V2-022",
+    "description": "React FastAPI PostgreSQL",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-022-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-023-check",
+    "configurationIdentifier": "V2-023",
+    "description": "Vue Express MongoDB",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-023-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-023-setup",
+    "configurationIdentifier": "V2-023",
+    "description": "Vue Express MongoDB",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-023-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-024-check",
+    "configurationIdentifier": "V2-024",
+    "description": "Vue FastAPI PostgreSQL",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-024-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-024-setup",
+    "configurationIdentifier": "V2-024",
+    "description": "Vue FastAPI PostgreSQL",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-024-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-025-check",
+    "configurationIdentifier": "V2-025",
+    "description": "Mobile Express",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-025-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-025-setup",
+    "configurationIdentifier": "V2-025",
+    "description": "Mobile Express",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-025-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-026-check",
+    "configurationIdentifier": "V2-026",
+    "description": "Mobile FastAPI",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-026-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-026-setup",
+    "configurationIdentifier": "V2-026",
+    "description": "Mobile FastAPI",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-026-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-027-check",
+    "configurationIdentifier": "V2-027",
+    "description": "Web mobile Express",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-027-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-027-setup",
+    "configurationIdentifier": "V2-027",
+    "description": "Web mobile Express",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-027-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-028-check",
+    "configurationIdentifier": "V2-028",
+    "description": "Web mobile FastAPI",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-028-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-028-setup",
+    "configurationIdentifier": "V2-028",
+    "description": "Web mobile FastAPI",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-028-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-029-check",
+    "configurationIdentifier": "V2-029",
+    "description": "Supabase web",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-029-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-029-setup",
+    "configurationIdentifier": "V2-029",
+    "description": "Supabase web",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-029-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-030-check",
+    "configurationIdentifier": "V2-030",
+    "description": "Firebase web",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-030-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-030-setup",
+    "configurationIdentifier": "V2-030",
+    "description": "Firebase web",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-030-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-031-check",
+    "configurationIdentifier": "V2-031",
+    "description": "Supabase mobile",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-031-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-031-setup",
+    "configurationIdentifier": "V2-031",
+    "description": "Supabase mobile",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-031-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-032-check",
+    "configurationIdentifier": "V2-032",
+    "description": "Firebase mobile",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-032-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-032-setup",
+    "configurationIdentifier": "V2-032",
+    "description": "Firebase mobile",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v24.24.0",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-032-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-033-check",
+    "configurationIdentifier": "V2-033",
+    "description": "Docker MongoDB",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-033-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-033-setup",
+    "configurationIdentifier": "V2-033",
+    "description": "Docker MongoDB",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-033-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-034-check",
+    "configurationIdentifier": "V2-034",
+    "description": "Docker PostgreSQL",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-034-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-034-setup",
+    "configurationIdentifier": "V2-034",
+    "description": "Docker PostgreSQL",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-034-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-035-check",
+    "configurationIdentifier": "V2-035",
+    "description": "Express Docker",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-035-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-035-setup",
+    "configurationIdentifier": "V2-035",
+    "description": "Express Docker",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-035-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-036-check",
+    "configurationIdentifier": "V2-036",
+    "description": "FastAPI Docker",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-036-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-036-setup",
+    "configurationIdentifier": "V2-036",
+    "description": "FastAPI Docker",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-036-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-037-check",
+    "configurationIdentifier": "V2-037",
+    "description": "Actions enabled",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-037-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-037-setup",
+    "configurationIdentifier": "V2-037",
+    "description": "Actions enabled",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-037-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-038-check",
+    "configurationIdentifier": "V2-038",
+    "description": "Actions disabled",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-038-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-038-setup",
+    "configurationIdentifier": "V2-038",
+    "description": "Actions disabled",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-038-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-039-check",
+    "configurationIdentifier": "V2-039",
+    "description": "Publishing disabled",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-039-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-039-setup",
+    "configurationIdentifier": "V2-039",
+    "description": "Publishing disabled",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-039-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-040-check",
+    "configurationIdentifier": "V2-040",
+    "description": "Private repository selection",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-040-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-040-setup",
+    "configurationIdentifier": "V2-040",
+    "description": "Private repository selection",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-040-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-041-check",
+    "configurationIdentifier": "V2-041",
+    "description": "Public repository selection",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-041-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-V2-041-setup",
+    "configurationIdentifier": "V2-041",
+    "description": "Public repository selection",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/V2-041-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-VUE-AUTH-check",
+    "configurationIdentifier": "VUE-AUTH",
+    "description": "Vue TypeScript authentication and validation",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/VUE-AUTH-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-VUE-AUTH-setup",
+    "configurationIdentifier": "VUE-AUTH",
+    "description": "Vue TypeScript authentication and validation",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/VUE-AUTH-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-VUE-CHART-check",
+    "configurationIdentifier": "VUE-CHART",
+    "description": "Vue chart and forms",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/VUE-CHART-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-VUE-CHART-setup",
+    "configurationIdentifier": "VUE-CHART",
+    "description": "Vue chart and forms",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/VUE-CHART-setup.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-VUE-TAILWIND-TS-check",
+    "configurationIdentifier": "VUE-TAILWIND-TS",
+    "description": "Vue TypeScript Tailwind",
+    "task": "check",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/VUE-TAILWIND-TS-check.log"
+  },
+  {
+    "testIdentifier": "RUNTIME-VUE-TAILWIND-TS-setup",
+    "configurationIdentifier": "VUE-TAILWIND-TS",
+    "description": "Vue TypeScript Tailwind",
+    "task": "setup",
+    "expectedOutcome": "Exit status 0 with real installed dependencies",
+    "actualOutcome": "Exit 0; ",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registryCapturedAt": "2026-12-28T09:11:28.984Z"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real installation and generated component tests; database unit tests explicitly use fixtures; live integration depends on TEST_DATABASE_URL",
+    "logfile": ".work/runtime/VUE-TAILWIND-TS-setup.log"
+  }
+]

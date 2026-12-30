@@ -1,0 +1,135 @@
+[
+  {
+    "testIdentifier": "V3-019",
+    "configurationIdentifier": "extended",
+    "description": "Express and independent FastAPI run simultaneously",
+    "expectedOutcome": "Assertions pass",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution"
+  },
+  {
+    "testIdentifier": "SEED-01",
+    "configurationIdentifier": "extended",
+    "description": "MongoDB and pg seeds are idempotent on dedicated development fixtures",
+    "expectedOutcome": "Assertions pass",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local execution"
+  },
+  {
+    "testIdentifier": "V3-036",
+    "configurationIdentifier": "extended",
+    "description": "Generated multi-service CI has selected jobs and real dedicated database wiring",
+    "expectedOutcome": "Assertions pass",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Local structural validation; not hosted GitHub Actions execution"
+  },
+  {
+    "testIdentifier": "V3-037",
+    "configurationIdentifier": "extended",
+    "description": "Clean reference README commands match generated scripts and source contains no local secrets",
+    "expectedOutcome": "Assertions pass",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generated source and documentation validation"
+  },
+  {
+    "testIdentifier": "V3-041",
+    "configurationIdentifier": "extended",
+    "description": "Second TorqueChain workspace completed clean setup and all component checks",
+    "expectedOutcome": "Assertions pass",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Completed real dependency setup in a second independent venv; execution records checked"
+  },
+  {
+    "testIdentifier": "DB-PRISMA",
+    "configurationIdentifier": "PRISMA-TS",
+    "description": "Live Prisma 7 migration, generation, model seed idempotency and integration test",
+    "expectedOutcome": "Migration applies only to disposable test database; model persists one seed",
+    "actualOutcome": "Real migration, generated client, validation, live ping and two idempotent seed runs passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "prisma": "7.10.1"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local PostgreSQL and Prisma engine"
+  },
+  {
+    "testIdentifier": "BROWSER-AUTH",
+    "configurationIdentifier": "torquechain",
+    "description": "Real Chromium registration, login, persistent session, logout and chart navigation",
+    "expectedOutcome": "Browser UI works with live session backend and disposable MongoDB",
+    "actualOutcome": "Registration, logout, login, session identity, CSRF rejection and routed chart passed in Chromium",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live Chromium, Vite, Express and MongoDB; no auth mocks"
+  },
+  {
+    "testIdentifier": "AUDIT-01",
+    "configurationIdentifier": "torquechain",
+    "description": "Root dependency security command with real npm and Python audit sources",
+    "expectedOutcome": "Every selected dependency audit completes without high-severity findings",
+    "actualOutcome": "Exit 1",
+    "executionStatus": "FAIL",
+    "dependencyVersions": {
+      "node": "v22.23.3",
+      "registry": "registry/dependencies.json"
+    },
+    "failureReason": "npm notice run torquechain@0.1.0 security\nnpm notice run node scripts/tasks.mjs security\nfound 0 vulnerabilities\nfound 0 vulnerabilities\nfound 0 vulnerabilities\nNo known vulnerabilities found\n# npm audit report\n\nzod  <4.6.6\nSeverity: high\nZod can exhaust memory while validating oversized constrained collections - https://github.com/advisories/GHSA-mrhx-c7xc-m3w5\nfix available via `npm audit fix --force`\nWill install hardhat@2.30.0, which is a breaking change\nnode_modules/zod\n  @nomicfoundation/hardhat-zod-utils  *\n  Depends on vulnerable versions of zod\n  node_modules/@nomicfoundation/hardhat-zod-utils\n    hardhat  >=3.0.0-next.0\n    Depends on vulnerable versions of @nomicfoundation/hardhat-zod-utils\n    Depends on vulnerable versions of zod\n    node_modules/hardhat\n\n3 high severity vulnerabilities\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n",
+    "mockedVersusLive": "Live external advisory sources; unavailable sources are not counted as a successful audit",
+    "logfile": ".work/security.log"
+  },
+  {
+    "testIdentifier": "BROWSER-AUTH-react",
+    "configurationIdentifier": "torquechain",
+    "description": "Real Chromium registration, login, persistent session and logout through react",
+    "expectedOutcome": "Browser UI works with live session backend and disposable MongoDB",
+    "actualOutcome": "Registration, logout, login, session identity and CSRF rejection passed in Chromium",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live Chromium, Vite, Express and MongoDB; no auth mocks"
+  },
+  {
+    "testIdentifier": "BROWSER-AUTH-vue",
+    "configurationIdentifier": "vue-auth",
+    "description": "Real Chromium registration, login, persistent session and logout through vue",
+    "expectedOutcome": "Browser UI works with live session backend and disposable MongoDB",
+    "actualOutcome": "Registration, logout, login, session identity and CSRF rejection passed in Chromium",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live Chromium, Vite, Express and MongoDB; no auth mocks"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "preset": "mobile-application",
+  "project": {
+    "architecture": "single"
+  },
+  "mobile": {
+    "enabled": true,
+    "language": "typescript"
+  }
+}

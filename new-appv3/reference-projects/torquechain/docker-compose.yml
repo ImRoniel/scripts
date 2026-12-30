@@ -1,0 +1,118 @@
+{
+  "services": {
+    "db": {
+      "image": "mongo:8",
+      "ports": [
+        "127.0.0.1:27017:27017"
+      ],
+      "volumes": [
+        "dbdata:/data/db"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "mongosh",
+          "--quiet",
+          "--eval",
+          "db.adminCommand({ping:1}).ok"
+        ],
+        "interval": "5s",
+        "timeout": "5s",
+        "retries": 20
+      }
+    },
+    "api": {
+      "build": "./server",
+      "environment": {
+        "HOST": "0.0.0.0",
+        "PORT": "5000",
+        "DATABASE_URL": "mongodb://db:27017/torquechain_dev",
+        "AI_URL": "http://ai:8000",
+        "CHAIN_RPC_URL": "http://chain:8545"
+      },
+      "env_file": [
+        "./server/.env"
+      ],
+      "init": true,
+      "stop_grace_period": "12s",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:5000/health').then(response=>process.exit(response.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "5s",
+        "timeout": "5s",
+        "retries": 30,
+        "start_period": "10s"
+      },
+      "ports": [
+        "127.0.0.1:5000:5000"
+      ],
+      "depends_on": {
+        "db": {
+          "condition": "service_healthy"
+        }
+      },
+      "volumes": [
+        "privatefiles:/app/.data"
+      ]
+    },
+    "ai": {
+      "build": "./ai-service",
+      "environment": {
+        "HOST": "0.0.0.0",
+        "PORT": "8000"
+      },
+      "env_file": [
+        "./ai-service/.env"
+      ],
+      "init": true,
+      "stop_grace_period": "12s",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+        ],
+        "interval": "5s",
+        "timeout": "5s",
+        "retries": 30,
+        "start_period": "10s"
+      }
+    },
+    "chain": {
+      "build": "./blockchain",
+      "environment": {
+        "HOST": "0.0.0.0",
+        "PORT": "8545"
+      },
+      "env_file": [
+        "./blockchain/.env"
+      ],
+      "init": true,
+      "stop_grace_period": "12s",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:8545',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method:'eth_chainId',params:[]})}).then(response=>process.exit(response.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "5s",
+        "timeout": "5s",
+        "retries": 30,
+        "start_period": "10s"
+      },
+      "ports": [
+        "127.0.0.1:8545:8545"
+      ]
+    }
+  },
+  "volumes": {
+    "dbdata": {},
+    "privatefiles": {}
+  }
+}

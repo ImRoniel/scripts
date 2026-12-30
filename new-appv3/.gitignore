@@ -1,0 +1,14 @@
+.work/
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+baseline/TorqueChain-Master.docx
+templates/torquechain/project-management/master-extracted.txt

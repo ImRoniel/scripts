@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {execFileSync} from 'node:child_process';
+const [name,version]=process.argv.slice(2);
+if(!name || !/^\d+\.\d+\.\d+$/.test(version || ''))throw Error('Usage: node scripts/pin-dependency.mjs package exact.version.number');
+const target=new URL('../registry/dependencies.json',import.meta.url);
+const registry=JSON.parse(fs.readFileSync(target,'utf8'));
+if(!registry.npm[name])throw Error('Only registered packages can be updated');
+const metadata=JSON.parse(execFileSync('curl',['--fail','--max-time','30','-sS',`https://registry.npmjs.org/${encodeURIComponent(name)}/${version}`],{maxBuffer:10*1024*1024}));
+if(metadata.version!==version)throw Error('Registry version mismatch');
+registry.npm[name]={version:metadata.version,engines:metadata.engines,peerDependencies:metadata.peerDependencies};
+fs.writeFileSync(target,JSON.stringify(registry,null,2)+'\n');console.log(`${name} pinned to ${version}`);

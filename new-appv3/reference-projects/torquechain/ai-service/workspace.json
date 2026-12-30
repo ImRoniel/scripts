@@ -1,0 +1,10 @@
+{
+  "type": "training-inference",
+  "demonstrations": [
+    "anomaly",
+    "regression",
+    "baseline"
+  ],
+  "dataSource": "SIMULATED",
+  "seed": 42
+}

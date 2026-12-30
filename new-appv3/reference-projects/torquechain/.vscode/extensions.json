@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "oxc.oxc-vscode",
+    "bradlc.vscode-tailwindcss",
+    "ms-python.python",
+    "charliermarsh.ruff",
+    "mongodb.mongodb-vscode",
+    "ms-azuretools.vscode-containers"
+  ]
+}

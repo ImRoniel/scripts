@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "preset": "ai-application",
+  "project": {
+    "architecture": "modular-services"
+  },
+  "frontend": {
+    "framework": "react"
+  },
+  "backend": {
+    "framework": "express"
+  },
+  "ai": {
+    "enabled": true
+  }
+}

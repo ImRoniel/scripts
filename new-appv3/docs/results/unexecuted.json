@@ -1,0 +1,13 @@
+{
+  "requestedCasesOutstanding": [],
+  "fullCategoricalSpace": {
+    "axes": "model-count.json",
+    "acceptedTopologyGroups": "model-valid-groups.json",
+    "executableDefinition": "tests/space.mjs",
+    "completedRuntimeCaseRecords": "runtime.json",
+    "remaining": "All accepted canonical selections except individually recorded cases. Identity, ports, API prefixes and roles are constrained parameters, not enumerated categorical axes.",
+    "reason": "Full runtime enumeration is computationally infeasible in this environment; no exhaustive runtime claim.",
+    "resume": "node tests/exhaustive.mjs --mode runtime --resume",
+    "checkpoint": ".work/exhaustive/runtime-checkpoint.json"
+  }
+}

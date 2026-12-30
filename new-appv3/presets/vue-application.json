@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "preset": "vue-application",
+  "frontend": {
+    "framework": "vue",
+    "language": "typescript",
+    "router": true,
+    "state": "pinia",
+    "query": true,
+    "forms": true,
+    "charts": "echarts",
+    "starter": "dashboard"
+  }
+}

@@ -1,0 +1,1540 @@
+{
+  "schemaVersion": 1,
+  "dimensions": {
+    "project.architecture": [
+      "single",
+      "client-server",
+      "modular-monolith",
+      "modular-services",
+      "multi-client",
+      "independent-services"
+    ],
+    "project.layout": [
+      "classic",
+      "workspace",
+      "single"
+    ],
+    "frontend.framework": [
+      "none",
+      "react",
+      "vue"
+    ],
+    "frontend.language": [
+      "javascript",
+      "typescript"
+    ],
+    "frontend.styling": [
+      "css",
+      "modules",
+      "tailwind"
+    ],
+    "frontend.ui": [
+      "none",
+      "shadcn"
+    ],
+    "frontend.http": [
+      "fetch",
+      "axios"
+    ],
+    "frontend.state": [
+      "none",
+      "zustand",
+      "redux",
+      "pinia"
+    ],
+    "frontend.charts": [
+      "none",
+      "echarts",
+      "chartjs",
+      "recharts"
+    ],
+    "frontend.starter": [
+      "blank",
+      "landing",
+      "dashboard",
+      "authentication",
+      "dashboard-auth"
+    ],
+    "backend.framework": [
+      "none",
+      "express",
+      "fastapi"
+    ],
+    "backend.language": [
+      "javascript",
+      "typescript"
+    ],
+    "backend.organization": [
+      "minimal",
+      "mvc",
+      "layered",
+      "modular",
+      "clean"
+    ],
+    "mobile.language": [
+      "javascript",
+      "typescript"
+    ],
+    "database.engine": [
+      "none",
+      "mongodb",
+      "postgresql"
+    ],
+    "database.adapter": [
+      "auto",
+      "none",
+      "mongoose",
+      "pg",
+      "prisma",
+      "pymongo",
+      "psycopg"
+    ],
+    "authentication.strategy": [
+      "none",
+      "session"
+    ],
+    "authentication.authorization": [
+      "authenticated",
+      "rbac",
+      "grants"
+    ],
+    "cloud": [
+      "none",
+      "supabase",
+      "firebase"
+    ],
+    "storage.provider": [
+      "none",
+      "local",
+      "supabase"
+    ],
+    "ai.type": [
+      "api",
+      "training",
+      "inference",
+      "training-inference",
+      "analytics"
+    ],
+    "blockchain.template": [
+      "empty",
+      "simple",
+      "registry"
+    ],
+    "testing": [
+      "minimal",
+      "standard",
+      "comprehensive",
+      "research"
+    ],
+    "docker": [
+      "none",
+      "database",
+      "backend",
+      "services",
+      "full"
+    ],
+    "documentation": [
+      "minimal",
+      "developer",
+      "professional",
+      "academic"
+    ],
+    "github.visibility": [
+      "private",
+      "public"
+    ]
+  },
+  "rules": [
+    {
+      "id": "react-libraries",
+      "requires": [
+        "react"
+      ],
+      "when": [
+        "shadcn",
+        "zustand",
+        "redux",
+        "recharts"
+      ],
+      "conflicts": [
+        "vue",
+        "no-frontend"
+      ]
+    },
+    {
+      "id": "vue-state",
+      "requires": [
+        "vue"
+      ],
+      "when": [
+        "pinia"
+      ],
+      "conflicts": [
+        "react",
+        "no-frontend"
+      ]
+    },
+    {
+      "id": "sessions",
+      "requires": [
+        "express",
+        "persistent-database"
+      ],
+      "when": [
+        "session"
+      ],
+      "conflicts": [
+        "fastapi",
+        "no-backend",
+        "no-database"
+      ]
+    },
+    {
+      "id": "rbac",
+      "requires": [
+        "session"
+      ],
+      "when": [
+        "rbac",
+        "grants"
+      ],
+      "conflicts": [
+        "no-authentication"
+      ]
+    },
+    {
+      "id": "private-storage",
+      "requires": [
+        "session"
+      ],
+      "when": [
+        "local-storage",
+        "supabase-storage"
+      ],
+      "conflicts": [
+        "no-authentication"
+      ]
+    },
+    {
+      "id": "prisma",
+      "requires": [
+        "express",
+        "postgresql"
+      ],
+      "when": [
+        "prisma"
+      ],
+      "conflicts": [
+        "mongodb",
+        "fastapi"
+      ]
+    },
+    {
+      "id": "blockchain",
+      "requires": [
+        "node",
+        "sha256"
+      ],
+      "when": [
+        "blockchain"
+      ],
+      "conflicts": [
+        "hashing-disabled"
+      ]
+    },
+    {
+      "id": "ports",
+      "requires": [
+        "unique-selected-ports"
+      ],
+      "when": [
+        "multi-service"
+      ],
+      "conflicts": [
+        "duplicate-port"
+      ]
+    },
+    {
+      "id": "publishing",
+      "requires": [
+        "git",
+        "gh-authenticated",
+        "initial-commit"
+      ],
+      "when": [
+        "github-push"
+      ],
+      "conflicts": [
+        "no-repository"
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "identifier": "project.architecture:single",
+      "category": "project.architecture",
+      "displayName": "single",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "project.architecture:client-server",
+      "category": "project.architecture",
+      "displayName": "client-server",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "project.architecture:modular-monolith",
+      "category": "project.architecture",
+      "displayName": "modular-monolith",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "project.architecture:modular-services",
+      "category": "project.architecture",
+      "displayName": "modular-services",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "project.architecture:multi-client",
+      "category": "project.architecture",
+      "displayName": "multi-client",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "project.architecture:independent-services",
+      "category": "project.architecture",
+      "displayName": "independent-services",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "project.layout:classic",
+      "category": "project.layout",
+      "displayName": "classic",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "project.layout:workspace",
+      "category": "project.layout",
+      "displayName": "workspace",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "project.layout:single",
+      "category": "project.layout",
+      "displayName": "single",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "core/generate.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.framework:none",
+      "category": "frontend.framework",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.framework:react",
+      "category": "frontend.framework",
+      "displayName": "react",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "19.3.1",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.framework:vue",
+      "category": "frontend.framework",
+      "displayName": "vue",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "3.5.48",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.language:javascript",
+      "category": "frontend.language",
+      "displayName": "javascript",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.language:typescript",
+      "category": "frontend.language",
+      "displayName": "typescript",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "5.9.3",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.styling:css",
+      "category": "frontend.styling",
+      "displayName": "css",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.styling:modules",
+      "category": "frontend.styling",
+      "displayName": "modules",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.styling:tailwind",
+      "category": "frontend.styling",
+      "displayName": "tailwind",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.ui:none",
+      "category": "frontend.ui",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.ui:shadcn",
+      "category": "frontend.ui",
+      "displayName": "shadcn",
+      "requires": [
+        "react"
+      ],
+      "conflicts": [
+        "vue",
+        "no-frontend"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.http:fetch",
+      "category": "frontend.http",
+      "displayName": "fetch",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.http:axios",
+      "category": "frontend.http",
+      "displayName": "axios",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "1.23.0",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.state:none",
+      "category": "frontend.state",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.state:zustand",
+      "category": "frontend.state",
+      "displayName": "zustand",
+      "requires": [
+        "react"
+      ],
+      "conflicts": [
+        "vue",
+        "no-frontend"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "5.1.1",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.state:redux",
+      "category": "frontend.state",
+      "displayName": "redux",
+      "requires": [
+        "react"
+      ],
+      "conflicts": [
+        "vue",
+        "no-frontend"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.state:pinia",
+      "category": "frontend.state",
+      "displayName": "pinia",
+      "requires": [
+        "vue"
+      ],
+      "conflicts": [
+        "react",
+        "no-frontend"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "4.1.1",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.charts:none",
+      "category": "frontend.charts",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.charts:echarts",
+      "category": "frontend.charts",
+      "displayName": "echarts",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "6.1.0",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.charts:chartjs",
+      "category": "frontend.charts",
+      "displayName": "chartjs",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.charts:recharts",
+      "category": "frontend.charts",
+      "displayName": "recharts",
+      "requires": [
+        "react"
+      ],
+      "conflicts": [
+        "vue",
+        "no-frontend"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "3.11.3",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.starter:blank",
+      "category": "frontend.starter",
+      "displayName": "blank",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.starter:landing",
+      "category": "frontend.starter",
+      "displayName": "landing",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.starter:dashboard",
+      "category": "frontend.starter",
+      "displayName": "dashboard",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.starter:authentication",
+      "category": "frontend.starter",
+      "displayName": "authentication",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "frontend.starter:dashboard-auth",
+      "category": "frontend.starter",
+      "displayName": "dashboard-auth",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/frontend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.framework:none",
+      "category": "backend.framework",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.framework:express",
+      "category": "backend.framework",
+      "displayName": "express",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "5.3.0",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.framework:fastapi",
+      "category": "backend.framework",
+      "displayName": "fastapi",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "python>=3.12",
+        "python3-venv"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/python.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.language:javascript",
+      "category": "backend.language",
+      "displayName": "javascript",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.language:typescript",
+      "category": "backend.language",
+      "displayName": "typescript",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "5.9.3",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.organization:minimal",
+      "category": "backend.organization",
+      "displayName": "minimal",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.organization:mvc",
+      "category": "backend.organization",
+      "displayName": "mvc",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.organization:layered",
+      "category": "backend.organization",
+      "displayName": "layered",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.organization:modular",
+      "category": "backend.organization",
+      "displayName": "modular",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "backend.organization:clean",
+      "category": "backend.organization",
+      "displayName": "clean",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "mobile.language:javascript",
+      "category": "mobile.language",
+      "displayName": "javascript",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/mobile.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "mobile.language:typescript",
+      "category": "mobile.language",
+      "displayName": "typescript",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "5.9.3",
+      "generator": "generators/mobile.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.engine:none",
+      "category": "database.engine",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.engine:mongodb",
+      "category": "database.engine",
+      "displayName": "mongodb",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.engine:postgresql",
+      "category": "database.engine",
+      "displayName": "postgresql",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.adapter:auto",
+      "category": "database.adapter",
+      "displayName": "auto",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.adapter:none",
+      "category": "database.adapter",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.adapter:mongoose",
+      "category": "database.adapter",
+      "displayName": "mongoose",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "9.13.7",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.adapter:pg",
+      "category": "database.adapter",
+      "displayName": "pg",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "8.23.1",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.adapter:prisma",
+      "category": "database.adapter",
+      "displayName": "prisma",
+      "requires": [
+        "express",
+        "postgresql"
+      ],
+      "conflicts": [
+        "mongodb",
+        "fastapi"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "7.10.1",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.adapter:pymongo",
+      "category": "database.adapter",
+      "displayName": "pymongo",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "database.adapter:psycopg",
+      "category": "database.adapter",
+      "displayName": "psycopg",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/database.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "authentication.strategy:none",
+      "category": "authentication.strategy",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "authentication.strategy:session",
+      "category": "authentication.strategy",
+      "displayName": "session",
+      "requires": [
+        "express",
+        "persistent-database"
+      ],
+      "conflicts": [
+        "fastapi",
+        "no-backend",
+        "no-database"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "authentication.authorization:authenticated",
+      "category": "authentication.authorization",
+      "displayName": "authenticated",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "authentication.authorization:rbac",
+      "category": "authentication.authorization",
+      "displayName": "rbac",
+      "requires": [
+        "session"
+      ],
+      "conflicts": [
+        "no-authentication"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "authentication.authorization:grants",
+      "category": "authentication.authorization",
+      "displayName": "grants",
+      "requires": [
+        "session"
+      ],
+      "conflicts": [
+        "no-authentication"
+      ],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "cloud:none",
+      "category": "cloud",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/cloud.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "cloud:supabase",
+      "category": "cloud",
+      "displayName": "supabase",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/cloud.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "cloud:firebase",
+      "category": "cloud",
+      "displayName": "firebase",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=24.12"
+      ],
+      "compatibleVersions": "13.5.1",
+      "generator": "generators/cloud.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "storage.provider:none",
+      "category": "storage.provider",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "storage.provider:local",
+      "category": "storage.provider",
+      "displayName": "local",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "storage.provider:supabase",
+      "category": "storage.provider",
+      "displayName": "supabase",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/backend.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "ai.type:api",
+      "category": "ai.type",
+      "displayName": "api",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "python>=3.12",
+        "python3-venv"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/python.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "ai.type:training",
+      "category": "ai.type",
+      "displayName": "training",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "python>=3.12",
+        "python3-venv"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/python.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "ai.type:inference",
+      "category": "ai.type",
+      "displayName": "inference",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "python>=3.12",
+        "python3-venv"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/python.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "ai.type:training-inference",
+      "category": "ai.type",
+      "displayName": "training-inference",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "python>=3.12",
+        "python3-venv"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/python.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "ai.type:analytics",
+      "category": "ai.type",
+      "displayName": "analytics",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "python>=3.12",
+        "python3-venv"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/python.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "blockchain.template:empty",
+      "category": "blockchain.template",
+      "displayName": "empty",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/blockchain.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "blockchain.template:simple",
+      "category": "blockchain.template",
+      "displayName": "simple",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/blockchain.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "blockchain.template:registry",
+      "category": "blockchain.template",
+      "displayName": "registry",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/blockchain.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "testing:minimal",
+      "category": "testing",
+      "displayName": "minimal",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/tooling.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "testing:standard",
+      "category": "testing",
+      "displayName": "standard",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/tooling.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "testing:comprehensive",
+      "category": "testing",
+      "displayName": "comprehensive",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/tooling.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "testing:research",
+      "category": "testing",
+      "displayName": "research",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/tooling.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "docker:none",
+      "category": "docker",
+      "displayName": "none",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/devops.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "docker:database",
+      "category": "docker",
+      "displayName": "database",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "docker",
+        "docker-compose"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/devops.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "docker:backend",
+      "category": "docker",
+      "displayName": "backend",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "docker",
+        "docker-compose"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/devops.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "docker:services",
+      "category": "docker",
+      "displayName": "services",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "docker",
+        "docker-compose"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/devops.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "docker:full",
+      "category": "docker",
+      "displayName": "full",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18",
+        "docker",
+        "docker-compose"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/devops.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "documentation:minimal",
+      "category": "documentation",
+      "displayName": "minimal",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/documentation.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "documentation:developer",
+      "category": "documentation",
+      "displayName": "developer",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/documentation.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "documentation:professional",
+      "category": "documentation",
+      "displayName": "professional",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/documentation.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "documentation:academic",
+      "category": "documentation",
+      "displayName": "academic",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/documentation.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "github.visibility:private",
+      "category": "github.visibility",
+      "displayName": "private",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/devops.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    },
+    {
+      "identifier": "github.visibility:public",
+      "category": "github.visibility",
+      "displayName": "public",
+      "requires": [],
+      "conflicts": [],
+      "runtimePrerequisites": [
+        "node>=22.18"
+      ],
+      "compatibleVersions": "see dependencies.json",
+      "generator": "generators/devops.mjs",
+      "verification": "tests/matrix.mjs and tests/runtime.mjs"
+    }
+  ],
+  "freeParameters": {
+    "projectName": "validated identifier",
+    "description": "bounded text",
+    "ports": "injective active service assignment in 1024..65535",
+    "roles": "unique configured uppercase identifiers"
+  },
+  "booleanDimensions": [
+    "frontend.router",
+    "frontend.forms",
+    "frontend.query",
+    "frontend.icons",
+    "mobile.enabled",
+    "mobile.router",
+    "additionalApi",
+    "ai.enabled",
+    "ai.jupyter",
+    "ai.matplotlib",
+    "blockchain.enabled",
+    "storage.hashing",
+    "storage.versioning",
+    "research",
+    "github.actions",
+    "github.init",
+    "github.commit",
+    "github.create",
+    "github.push",
+    "github.codeowners",
+    "editor.open",
+    "editor.installExtensions"
+  ]
+}

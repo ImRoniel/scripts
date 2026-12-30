@@ -1,0 +1,275 @@
+[
+  {
+    "testIdentifier": "TC-A01",
+    "configurationIdentifier": "torquechain",
+    "description": "Frontend TypeScript and production build",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A02",
+    "configurationIdentifier": "torquechain",
+    "description": "Express TypeScript build",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A03",
+    "configurationIdentifier": "torquechain",
+    "description": "Python environment and model inference tests",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A04",
+    "configurationIdentifier": "torquechain",
+    "description": "Hardhat compilation",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A05",
+    "configurationIdentifier": "torquechain",
+    "description": "Local chain starts and registry deploys",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A06",
+    "configurationIdentifier": "torquechain",
+    "description": "Independent AI and main API start with live MongoDB",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A07",
+    "configurationIdentifier": "torquechain",
+    "description": "Legacy and versioned health and unknown route",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A08",
+    "configurationIdentifier": "torquechain",
+    "description": "Registration, session identity and CSRF enforcement",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A09",
+    "configurationIdentifier": "torquechain",
+    "description": "Backend ownership denies unauthorized resource and admin access",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A10",
+    "configurationIdentifier": "torquechain",
+    "description": "Synthetic document upload and SHA-256 metadata",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A11",
+    "configurationIdentifier": "torquechain",
+    "description": "Unregistered document state",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A12",
+    "configurationIdentifier": "torquechain",
+    "description": "On-chain registration and retry-safe repeat",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A13",
+    "configurationIdentifier": "torquechain",
+    "description": "Original matches registered fingerprint",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A14",
+    "configurationIdentifier": "torquechain",
+    "description": "Modified copy produces mismatch",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A15",
+    "configurationIdentifier": "torquechain",
+    "description": "Synthetic dyno validation and inference contract",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A16",
+    "configurationIdentifier": "torquechain",
+    "description": "Authenticated PDF report infrastructure",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A17",
+    "configurationIdentifier": "torquechain",
+    "description": "Blockchain outage is unavailable, not mismatch",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A18",
+    "configurationIdentifier": "torquechain",
+    "description": "AI outage preserves API health and reports unavailability",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A19",
+    "configurationIdentifier": "torquechain",
+    "description": "Logout invalidates server session",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A20",
+    "configurationIdentifier": "torquechain",
+    "description": "Docker Compose configuration validates",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  },
+  {
+    "testIdentifier": "TC-A21",
+    "configurationIdentifier": "torquechain",
+    "description": "No private keys or real credentials in example files",
+    "expectedOutcome": "Assertion passes against the generated project",
+    "actualOutcome": "Assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live local integration"
+  }
+]

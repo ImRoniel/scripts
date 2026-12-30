@@ -1,0 +1,61 @@
+id,title,storyPoints,sprint,priority,memberPlaceholder,assignee,dependencies,acceptanceCriteria
+TC-001,Scope,3,1,P0,M1,,,Map six objectives and exclusions to testable requirements.
+TC-002,Literature,5,1,P0,M4,,,"Record sources, overlaps and defensible gaps."
+TC-003,Monorepo,3,1,P0,M1,,,"Create web, API, AI, chain and docs folders."
+TC-004,Environment,3,1,P0,M1,,TC-003,All members reproduce setup and run smoke tests.
+TC-005,Database design,5,1,P0,M3,,TC-001,"Review ERD, ownership, stores and diagrams."
+TC-006,Wireframes,5,1,P0,M2,,TC-001,Cover four roles and core workflows.
+TC-007,Hardhat trial,5,1,P0,M3,,TC-003,Register a file and distinguish altered bytes.
+TC-008,Dataset review,5,1,P0,M4,,,Inspect schema and rights or demonstrate a simulation fallback.
+TC-009,AI trial,5,1,P0,M4,,TC-008,Reproduce anomaly scores with a fixed seed.
+TC-010,React shell,3,1,P0,M2,,"TC-003,TC-006",Navigate responsive pages without runtime errors.
+TC-011,MongoDB,3,2,P0,M3,,"TC-004,TC-005",Connect to test DB and verify required indexes.
+TC-012,Authentication,5,2,P0,M1,,TC-011,"Hash passwords, reject duplicates and invalidate logout sessions."
+TC-013,Role checks,5,2,P0,M1,,"TC-012,TC-015",Build TC-015 first. Implement basic grant and revoke. Deny cross-vehicle reads and writes.
+TC-014,Sign-in screens,3,2,P0,M2,,TC-010,"Show validation, errors and loading feedback."
+TC-015,Vehicle API,5,2,P0,M3,,"TC-011,TC-012","Owner creates, reads, updates and archives a vehicle with baseline."
+TC-016,Passport UI,5,2,P0,M2,,"TC-010,TC-015",Display the correct vehicle and authorized history.
+TC-017,Parts API,5,2,P0,M3,,"TC-013,TC-015",Record installation and removal without losing history.
+TC-018,Versioning,5,2,P0,M1,,TC-017,Create a new setup on change and preserve prior snapshots.
+TC-019,Timeline,5,2,P0,M2,,"TC-016,TC-018",Display ordered changes and open historical setups.
+TC-020,Standard data,8,2,P0,M4,,"TC-008,TC-009","Rebuild runs with source, units, IDs and validation checks."
+TC-021,ECU API,5,3,P0,M1,,"TC-013,TC-018",Link tuner revisions to new configurations.
+TC-022,ECU screen,3,3,P0,M2,,TC-021,Show authorized versions and their dates.
+TC-023,File storage,3,3,P0,M3,,TC-011,Deny anonymous reads and verify authorized retrieval.
+TC-024,Upload checks,5,3,P0,M1,,"TC-013,TC-023",Reject invalid type or size and store approved originals.
+TC-025,SHA-256,3,3,P0,M3,,TC-024,Equal bytes match. Altered test copies differ.
+TC-026,Contract,5,3,P0,M3,,TC-007,Reject overwrites and unauthorized registrations.
+TC-027,Ethers integration,5,3,P0,M3,,"TC-025,TC-026","Save confirmed receipt, chain and contract against the correct file."
+TC-028,Verify and retry,5,3,P0,M1,,TC-027,Distinguish all five outcomes and prevent duplicate retries.
+TC-029,Evidence UI,5,3,P0,M2,,"TC-024,TC-028","Display status, timestamp and transaction when available."
+TC-030,Label anomalies,8,3,P0,M4,,TC-020,Reproduce injected faults and isolate labels from inputs.
+TC-031,CSV import,5,4,P0,M3,,"TC-018,TC-020",Attach validated rows to the selected setup.
+TC-032,Measurement checks,3,4,P0,M3,,TC-031,Identify bad rows and incompatible units.
+TC-033,Comparison API,5,4,P0,M1,,TC-032,Match hand calculations and handle a zero baseline.
+TC-034,Dyno charts,5,4,P0,M2,,TC-031,"Render labeled RPM, horsepower and torque series."
+TC-035,Comparison UI,5,4,P0,M2,,"TC-033,TC-034",Overlay compatible runs and warn on incompatible inputs.
+TC-036,Baseline,3,4,P0,M4,,TC-030,Reproduce median deviation results on grouped runs.
+TC-037,Isolation Forest,8,4,P0,M4,,"TC-030,TC-036",Lock threshold before scoring unseen runs and retain metrics.
+TC-038,Regression,3,4,P0,M4,,TC-020,Estimate eligible trends and reject insufficient data.
+TC-039,FastAPI,5,4,P0,M4,,"TC-037,TC-038","Validate inputs and return structured, versioned scores."
+TC-040,AI integration,5,4,P0,M1,,"TC-033,TC-039",Persist authorized results and handle timeouts.
+TC-041,Insights UI,5,5,P0,M2,,"TC-035,TC-040","Show flagged range, trend and limits without diagnosis."
+TC-042,PDF report,5,5,P0,M1,,"TC-028,TC-033,TC-040","Match history, verification and results to source records."
+TC-043,Grant lifecycle,5,5,P0,M3,,"TC-013,TC-015","Test expiration, duplicate grants and immediate revocation."
+TC-044,Permission screens,5,5,P0,M2,,TC-043,Owners manage grants and admins manage accounts within scope.
+TC-045,Audit events,3,5,P1,M3,,TC-013,Log sensitive operations with secrets excluded.
+TC-046,Model report,5,5,P0,M4,,"TC-037,TC-038","Document sources, splits, parameters, metrics and limitations."
+TC-047,Test scripts,5,5,P0,M4,,"TC-028,TC-040",Cover six objectives and all roles with fixtures.
+TC-048,Staging,5,5,P0,M1,,"TC-040,TC-042","Verify API, storage, database and AI connectivity."
+TC-049,Public testnet,5,5,P1,M3,,TC-027,Confirm a demo transaction or record the blocker and retain local evidence.
+TC-050,MVP review,5,5,P0,M1,,"TC-041,TC-042,TC-043,TC-044,TC-045,TC-046,TC-047,TC-048","Pass core journeys, classify defects and freeze features."
+TC-051,Functional QA,5,6,P0,M3,,TC-050,Record pass or fail evidence for every objective.
+TC-052,User evaluation,5,6,P0,M2,,TC-050,Observe approved tasks and record anonymized feedback.
+TC-053,Integrity QA,5,6,P0,M3,,TC-050,Deny forbidden actions and reproduce alteration checks.
+TC-054,Final metrics,5,6,P0,M4,,TC-046,Reproduce results separately by dataset source.
+TC-055,Release fixes,8,6,P0,M1,,"TC-051,TC-052,TC-053",Close and retest all release-blocking defects.
+TC-056,User manual,5,6,P0,M2,,TC-050,Verify illustrated steps for all supported roles.
+TC-057,Manuscript,8,6,P0,M4,,"TC-052,TC-054","Reconcile claims, findings and limitations with the build."
+TC-058,Recovery guide,3,6,P0,M1,,TC-048,"Rehearse installation, backup and restoration."
+TC-059,Defense demo,5,6,P0,M2,,TC-050,Rehearse the full journey and offline fallback.
+TC-060,Release archive,3,6,P0,M1,,"TC-055,TC-056,TC-057,TC-058,TC-059","Tag v1.0.0 with docs, safe fixtures, tests and release notes."

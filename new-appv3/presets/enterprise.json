@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "preset": "enterprise",
+  "project": {
+    "architecture": "modular-monolith",
+    "layout": "workspace"
+  },
+  "frontend": {
+    "framework": "react",
+    "language": "typescript",
+    "styling": "tailwind",
+    "ui": "shadcn",
+    "router": true,
+    "forms": true,
+    "query": true,
+    "starter": "dashboard-auth"
+  },
+  "backend": {
+    "framework": "express",
+    "language": "typescript",
+    "organization": "clean",
+    "openapi": true
+  },
+  "database": {
+    "engine": "postgresql",
+    "adapter": "prisma"
+  },
+  "authentication": {
+    "strategy": "session",
+    "authorization": "grants"
+  },
+  "storage": {
+    "provider": "local"
+  },
+  "testing": "comprehensive",
+  "docker": "backend",
+  "documentation": "professional",
+  "github": {
+    "actions": true
+  }
+}

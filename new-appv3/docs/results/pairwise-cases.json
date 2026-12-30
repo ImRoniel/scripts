@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "PAIR-986812cb21caa076",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "config": {
+      "schemaVersion": 1,
+      "generatorVersion": "3.0.0-alpha.1",
+      "preset": null,
+      "project": {
+        "name": "matrix-app",
+        "description": "",
+        "architecture": "client-server",
+        "layout": "classic"
+      },
+      "frontend": {
+        "framework": "vue",
+        "language": "typescript",
+        "styling": "tailwind",
+        "ui": "none",
+        "router": false,
+        "forms": false,
+        "query": false,
+        "http": "fetch",
+        "state": "none",
+        "icons": false,
+        "charts": "none",
+        "starter": "blank"
+      },
+      "mobile": {
+        "enabled": true,
+        "language": "typescript",
+        "router": false
+      },
+      "backend": {
+        "framework": "express",
+        "language": "javascript",
+        "organization": "mvc",
+        "apiPrefix": "/api",
+        "openapi": false
+      },
+      "database": {
+        "engine": "postgresql",
+        "adapter": "prisma"
+      },
+      "authentication": {
+        "strategy": "none",
+        "authorization": "authenticated",
+        "roles": [
+          "USER",
+          "ADMIN"
+        ],
+        "registrationRole": "USER"
+      },
+      "cloud": "supabase",
+      "storage": {
+        "provider": "none",
+        "hashing": true,
+        "versioning": true,
+        "maxUploadBytes": 5242880
+      },
+      "ai": {
+        "enabled": true,
+        "type": "training-inference",
+        "demonstrations": [
+          "anomaly",
+          "regression",
+          "baseline"
+        ],
+        "jupyter": false,
+        "matplotlib": false
+      },
+      "additionalApi": true,
+      "blockchain": {
+        "enabled": true,
+        "template": "registry"
+      },
+      "ports": {
+        "frontend": 5173,
+        "backend": 5000,
+        "ai": 8000,
+        "additionalApi": 8001,
+        "blockchain": 8545,
+        "mongodb": 27017,
+        "postgresql": 5432,
+        "mobile": 8081
+      },
+      "testing": "standard",
+      "docker": "none",
+      "documentation": "developer",
+      "research": false,
+      "github": {
+        "actions": false,
+        "init": false,
+        "commit": false,
+        "create": false,
+        "push": false,
+        "visibility": "private",
+        "codeowners": false
+      },
+      "editor": {
+        "open": false,
+        "installExtensions": false
+      },
+      "deployment": [],
+      "services": [
+        {
+          "id": "front",
+          "directory": "client",
+          "runtime": "node",
+          "port": 5173
+        },
+        {
+          "id": "mobile",
+          "directory": "mobile",
+          "runtime": "node",
+          "port": 8081
+        },
+        {
+          "id": "back",
+          "directory": "server",
+          "runtime": "node",
+          "port": 5000
+        },
+        {
+          "id": "api",
+          "directory": "python-api",
+          "runtime": "python",
+          "port": 8001
+        },
+        {
+          "id": "ai",
+          "directory": "ai-service",
+          "runtime": "python",
+          "port": 8000
+        },
+        {
+          "id": "chain",
+          "directory": "blockchain",
+          "runtime": "node",
+          "port": 8545
+        }
+      ]
+    }
+  },
+  {
+    "id": "PAIR-b27a555718163af7",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "config": {
+      "schemaVersion": 1,
+      "generatorVersion": "3.0.0-alpha.1",
+      "preset": null,
+      "project": {
+        "name": "matrix-app",
+        "description": "",
+        "architecture": "client-server",
+        "layout": "classic"
+      },
+      "frontend": {
+        "framework": "none",
+        "language": "typescript",
+        "styling": "css",
+        "ui": "none",
+        "router": false,
+        "forms": false,
+        "query": false,
+        "http": "fetch",
+        "state": "none",
+        "icons": false,
+        "charts": "none",
+        "starter": "blank"
+      },
+      "mobile": {
+        "enabled": true,
+        "language": "typescript",
+        "router": false
+      },
+      "backend": {
+        "framework": "fastapi",
+        "language": "javascript",
+        "organization": "mvc",
+        "apiPrefix": "/api",
+        "openapi": false
+      },
+      "database": {
+        "engine": "mongodb",
+        "adapter": "pymongo"
+      },
+      "authentication": {
+        "strategy": "none",
+        "authorization": "authenticated",
+        "roles": [
+          "USER",
+          "ADMIN"
+        ],
+        "registrationRole": "USER"
+      },
+      "cloud": "firebase",
+      "storage": {
+        "provider": "none",
+        "hashing": true,
+        "versioning": true,
+        "maxUploadBytes": 5242880
+      },
+      "ai": {
+        "enabled": true,
+        "type": "training-inference",
+        "demonstrations": [
+          "anomaly",
+          "regression",
+          "baseline"
+        ],
+        "jupyter": false,
+        "matplotlib": false
+      },
+      "additionalApi": true,
+      "blockchain": {
+        "enabled": true,
+        "template": "registry"
+      },
+      "ports": {
+        "frontend": 5173,
+        "backend": 5000,
+        "ai": 8000,
+        "additionalApi": 8001,
+        "blockchain": 8545,
+        "mongodb": 27017,
+        "postgresql": 5432,
+        "mobile": 8081
+      },
+      "testing": "standard",
+      "docker": "none",
+      "documentation": "developer",
+      "research": false,
+      "github": {
+        "actions": false,
+        "init": false,
+        "commit": false,
+        "create": false,
+        "push": false,
+        "visibility": "private",
+        "codeowners": false
+      },
+      "editor": {
+        "open": false,
+        "installExtensions": false
+      },
+      "deployment": [],
+      "services": [
+        {
+          "id": "mobile",
+          "directory": "mobile",
+          "runtime": "node",
+          "port": 8081
+        },
+        {
+          "id": "back",
+          "directory": "server",
+          "runtime": "python",
+          "port": 5000
+        },
+        {
+          "id": "api",
+          "directory": "python-api",
+          "runtime": "python",
+          "port": 8001
+        },
+        {
+          "id": "ai",
+          "directory": "ai-service",
+          "runtime": "python",
+          "port": 8000
+        },
+        {
+          "id": "chain",
+          "directory": "blockchain",
+          "runtime": "node",
+          "port": 8545
+        }
+      ]
+    }
+  },
+  {
+    "id": "PAIR-e02303cc00e24a76",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "config": {
+      "schemaVersion": 1,
+      "generatorVersion": "3.0.0-alpha.1",
+      "preset": null,
+      "project": {
+        "name": "matrix-app",
+        "description": "",
+        "architecture": "client-server",
+        "layout": "classic"
+      },
+      "frontend": {
+        "framework": "react",
+        "language": "javascript",
+        "styling": "css",
+        "ui": "none",
+        "router": false,
+        "forms": false,
+        "query": false,
+        "http": "fetch",
+        "state": "none",
+        "icons": false,
+        "charts": "none",
+        "starter": "blank"
+      },
+      "mobile": {
+        "enabled": true,
+        "language": "javascript",
+        "router": false
+      },
+      "backend": {
+        "framework": "none",
+        "language": "javascript",
+        "organization": "mvc",
+        "apiPrefix": "/api",
+        "openapi": false
+      },
+      "database": {
+        "engine": "none",
+        "adapter": "none"
+      },
+      "authentication": {
+        "strategy": "none",
+        "authorization": "authenticated",
+        "roles": [
+          "USER",
+          "ADMIN"
+        ],
+        "registrationRole": "USER"
+      },
+      "cloud": "none",
+      "storage": {
+        "provider": "none",
+        "hashing": true,
+        "versioning": true,
+        "maxUploadBytes": 5242880
+      },
+      "ai": {
+        "enabled": false,
+        "type": "training-inference",
+        "demonstrations": [
+          "anomaly",
+          "regression",
+          "baseline"
+        ],
+        "jupyter": false,
+        "matplotlib": false
+      },
+      "additionalApi": true,
+      "blockchain": {
+        "enabled": false,
+        "template": "registry"
+      },
+      "ports": {
+        "frontend": 5173,
+        "backend": 5000,
+        "ai": 8000,
+        "additionalApi": 8001,
+        "blockchain": 8545,
+        "mongodb": 27017,
+        "postgresql": 5432,
+        "mobile": 8081
+      },
+      "testing": "standard",
+      "docker": "none",
+      "documentation": "developer",
+      "research": false,
+      "github": {
+        "actions": false,
+        "init": false,
+        "commit": false,
+        "create": false,
+        "push": false,
+        "visibility": "private",
+        "codeowners": false
+      },
+      "editor": {
+        "open": false,
+        "installExtensions": false
+      },
+      "deployment": [],
+      "services": [
+        {
+          "id": "front",
+          "directory": "client",
+          "runtime": "node",
+          "port": 5173
+        },
+        {
+          "id": "mobile",
+          "directory": "mobile",
+          "runtime": "node",
+          "port": 8081
+        },
+        {
+          "id": "api",
+          "directory": "python-api",
+          "runtime": "python",
+          "port": 8001
+        }
+      ]
+    }
+  },
+  {
+    "id": "PAIR-15e27710d1be2a08",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "config": {
+      "schemaVersion": 1,
+      "generatorVersion": "3.0.0-alpha.1",
+      "preset": null,
+      "project": {
+        "name": "matrix-app",
+        "description": "",
+        "architecture": "client-server",
+        "layout": "classic"
+      },
+      "frontend": {
+        "framework": "vue",
+        "language": "javascript",
+        "styling": "tailwind",
+        "ui": "none",
+        "router": false,
+        "forms": false,
+        "query": false,
+        "http": "fetch",
+        "state": "none",
+        "icons": false,
+        "charts": "none",
+        "starter": "blank"
+      },
+      "mobile": {
+        "enabled": true,
+        "language": "javascript",
+        "router": false
+      },
+      "backend": {
+        "framework": "express",
+        "language": "javascript",
+        "organization": "mvc",
+        "apiPrefix": "/api",
+        "openapi": false
+      },
+      "database": {
+        "engine": "postgresql",
+        "adapter": "prisma"
+      },
+      "authentication": {
+        "strategy": "none",
+        "authorization": "authenticated",
+        "roles": [
+          "USER",
+          "ADMIN"
+        ],
+        "registrationRole": "USER"
+      },
+      "cloud": "firebase",
+      "storage": {
+        "provider": "none",
+        "hashing": true,
+        "versioning": true,
+        "maxUploadBytes": 5242880
+      },
+      "ai": {
+        "enabled": false,
+        "type": "training-inference",
+        "demonstrations": [
+          "anomaly",
+          "regression",
+          "baseline"
+        ],
+        "jupyter": false,
+        "matplotlib": false
+      },
+      "additionalApi": false,
+      "blockchain": {
+        "enabled": false,
+        "template": "registry"
+      },
+      "ports": {
+        "frontend": 5173,
+        "backend": 5000,
+        "ai": 8000,
+        "additionalApi": 8001,
+        "blockchain": 8545,
+        "mongodb": 27017,
+        "postgresql": 5432,
+        "mobile": 8081
+      },
+      "testing": "standard",
+      "docker": "none",
+      "documentation": "developer",
+      "research": false,
+      "github": {
+        "actions": false,
+        "init": false,
+        "commit": false,
+        "create": false,
+        "push": false,
+        "visibility": "private",
+        "codeowners": false
+      },
+      "editor": {
+        "open": false,
+        "installExtensions": false
+      },
+      "deployment": [],
+      "services": [
+        {
+          "id": "front",
+          "directory": "client",
+          "runtime": "node",
+          "port": 5173
+        },
+        {
+          "id": "mobile",
+          "directory": "mobile",
+          "runtime": "node",
+          "port": 8081
+        },
+        {
+          "id": "back",
+          "directory": "server",
+          "runtime": "node",
+          "port": 5000
+        }
+      ]
+    }
+  },
+  {
+    "id": "PAIR-9ba0a099d4183e08",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "config": {
+      "schemaVersion": 1,
+      "generatorVersion": "3.0.0-alpha.1",
+      "preset": null,
+      "project": {
+        "name": "matrix-app",
+        "description": "",
+        "architecture": "client-server",
+        "layout": "classic"
+      },
+      "frontend": {
+        "framework": "none",
+        "language": "javascript",
+        "styling": "css",
+        "ui": "none",
+        "router": false,
+        "forms": false,
+        "query": false,
+        "http": "fetch",
+        "state": "none",
+        "icons": false,
+        "charts": "none",
+        "starter": "blank"
+      },
+      "mobile": {
+        "enabled": true,
+        "language": "javascript",
+        "router": false
+      },
+      "backend": {
+        "framework": "fastapi",
+        "language": "javascript",
+        "organization": "mvc",
+        "apiPrefix": "/api",
+        "openapi": false
+      },
+      "database": {
+        "engine": "mongodb",
+        "adapter": "pymongo"
+      },
+      "authentication": {
+        "strategy": "none",
+        "authorization": "authenticated",
+        "roles": [
+          "USER",
+          "ADMIN"
+        ],
+        "registrationRole": "USER"
+      },
+      "cloud": "supabase",
+      "storage": {
+        "provider": "none",
+        "hashing": true,
+        "versioning": true,
+        "maxUploadBytes": 5242880
+      },
+      "ai": {
+        "enabled": false,
+        "type": "training-inference",
+        "demonstrations": [
+          "anomaly",
+          "regression",
+          "baseline"
+        ],
+        "jupyter": false,
+        "matplotlib": false
+      },
+      "additionalApi": false,
+      "blockchain": {
+        "enabled": false,
+        "template": "registry"
+      },
+      "ports": {
+        "frontend": 5173,
+        "backend": 5000,
+        "ai": 8000,
+        "additionalApi": 8001,
+        "blockchain": 8545,
+        "mongodb": 27017,
+        "postgresql": 5432,
+        "mobile": 8081
+      },
+      "testing": "standard",
+      "docker": "none",
+      "documentation": "developer",
+      "research": false,
+      "github": {
+        "actions": false,
+        "init": false,
+        "commit": false,
+        "create": false,
+        "push": false,
+        "visibility": "private",
+        "codeowners": false
+      },
+      "editor": {
+        "open": false,
+        "installExtensions": false
+      },
+      "deployment": [],
+      "services": [
+        {
+          "id": "mobile",
+          "directory": "mobile",
+          "runtime": "node",
+          "port": 8081
+        },
+        {
+          "id": "back",
+          "directory": "server",
+          "runtime": "python",
+          "port": 5000
+        }
+      ]
+    }
+  },
+  {
+    "id": "PAIR-18fa1055e815baf3",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "config": {
+      "schemaVersion": 1,
+      "generatorVersion": "3.0.0-alpha.1",
+      "preset": null,
+      "project": {
+        "name": "matrix-app",
+        "description": "",
+        "architecture": "client-server",
+        "layout": "classic"
+      },
+      "frontend": {
+        "framework": "none",
+        "language": "javascript",
+        "styling": "css",
+        "ui": "none",
+        "router": false,
+        "forms": false,
+        "query": false,
+        "http": "fetch",
+        "state": "none",
+        "icons": false,
+        "charts": "none",
+        "starter": "blank"
+      },
+      "mobile": {
+        "enabled": false,
+        "language": "javascript",
+        "router": false
+      },
+      "backend": {
+        "framework": "none",
+        "language": "javascript",
+        "organization": "mvc",
+        "apiPrefix": "/api",
+        "openapi": false
+      },
+      "database": {
+        "engine": "none",
+        "adapter": "none"
+      },
+      "authentication": {
+        "strategy": "none",
+        "authorization": "authenticated",
+        "roles": [
+          "USER",
+          "ADMIN"
+        ],
+        "registrationRole": "USER"
+      },
+      "cloud": "none",
+      "storage": {
+        "provider": "none",
+        "hashing": true,
+        "versioning": true,
+        "maxUploadBytes": 5242880
+      },
+      "ai": {
+        "enabled": false,
+        "type": "training-inference",
+        "demonstrations": [
+          "anomaly",
+          "regression",
+          "baseline"
+        ],
+        "jupyter": false,
+        "matplotlib": false
+      },
+      "additionalApi": false,
+      "blockchain": {
+        "enabled": true,
+        "template": "registry"
+      },
+      "ports": {
+        "frontend": 5173,
+        "backend": 5000,
+        "ai": 8000,
+        "additionalApi": 8001,
+        "blockchain": 8545,
+        "mongodb": 27017,
+        "postgresql": 5432,
+        "mobile": 8081
+      },
+      "testing": "standard",
+      "docker": "none",
+      "documentation": "developer",
+      "research": false,
+      "github": {
+        "actions": false,
+        "init": false,
+        "commit": false,
+        "create": false,
+        "push": false,
+        "visibility": "private",
+        "codeowners": false
+      },
+      "editor": {
+        "open": false,
+        "installExtensions": false
+      },
+      "deployment": [],
+      "services": [
+        {
+          "id": "chain",
+          "directory": "blockchain",
+          "runtime": "node",
+          "port": 8545
+        }
+      ]
+    }
+  },
+  {
+    "id": "PAIR-b38ea21ad3427e81",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "config": {
+      "schemaVersion": 1,
+      "generatorVersion": "3.0.0-alpha.1",
+      "preset": null,
+      "project": {
+        "name": "matrix-app",
+        "description": "",
+        "architecture": "client-server",
+        "layout": "classic"
+      },
+      "frontend": {
+        "framework": "react",
+        "language": "javascript",
+        "styling": "tailwind",
+        "ui": "none",
+        "router": false,
+        "forms": false,
+        "query": false,
+        "http": "fetch",
+        "state": "none",
+        "icons": false,
+        "charts": "none",
+        "starter": "blank"
+      },
+      "mobile": {
+        "enabled": false,
+        "language": "javascript",
+        "router": false
+      },
+      "backend": {
+        "framework": "fastapi",
+        "language": "javascript",
+        "organization": "mvc",
+        "apiPrefix": "/api",
+        "openapi": false
+      },
+      "database": {
+        "engine": "none",
+        "adapter": "none"
+      },
+      "authentication": {
+        "strategy": "none",
+        "authorization": "authenticated",
+        "roles": [
+          "USER",
+          "ADMIN"
+        ],
+        "registrationRole": "USER"
+      },
+      "cloud": "none",
+      "storage": {
+        "provider": "none",
+        "hashing": true,
+        "versioning": true,
+        "maxUploadBytes": 5242880
+      },
+      "ai": {
+        "enabled": false,
+        "type": "training-inference",
+        "demonstrations": [
+          "anomaly",
+          "regression",
+          "baseline"
+        ],
+        "jupyter": false,
+        "matplotlib": false
+      },
+      "additionalApi": false,
+      "blockchain": {
+        "enabled": false,
+        "template": "registry"
+      },
+      "ports": {
+        "frontend": 5173,
+        "backend": 5000,
+        "ai": 8000,
+        "additionalApi": 8001,
+        "blockchain": 8545,
+        "mongodb": 27017,
+        "postgresql": 5432,
+        "mobile": 8081
+      },
+      "testing": "standard",
+      "docker": "none",
+      "documentation": "developer",
+      "research": false,
+      "github": {
+        "actions": false,
+        "init": false,
+        "commit": false,
+        "create": false,
+        "push": false,
+        "visibility": "private",
+        "codeowners": false
+      },
+      "editor": {
+        "open": false,
+        "installExtensions": false
+      },
+      "deployment": [],
+      "services": [
+        {
+          "id": "front",
+          "directory": "client",
+          "runtime": "node",
+          "port": 5173
+        },
+        {
+          "id": "back",
+          "directory": "server",
+          "runtime": "python",
+          "port": 5000
+        }
+      ]
+    }
+  },
+  {
+    "id": "PAIR-a150e6ceb7933e64",
+    "description": "Systematic legacy-topology pairwise runtime case",
+    "config": {
+      "schemaVersion": 1,
+      "generatorVersion": "3.0.0-alpha.1",
+      "preset": null,
+      "project": {
+        "name": "matrix-app",
+        "description": "",
+        "architecture": "client-server",
+        "layout": "classic"
+      },
+      "frontend": {
+        "framework": "vue",
+        "language": "javascript",
+        "styling": "tailwind",
+        "ui": "none",
+        "router": false,
+        "forms": false,
+        "query": false,
+        "http": "fetch",
+        "state": "none",
+        "icons": false,
+        "charts": "none",
+        "starter": "blank"
+      },
+      "mobile": {
+        "enabled": false,
+        "language": "javascript",
+        "router": false
+      },
+      "backend": {
+        "framework": "express",
+        "language": "javascript",
+        "organization": "mvc",
+        "apiPrefix": "/api",
+        "openapi": false
+      },
+      "database": {
+        "engine": "postgresql",
+        "adapter": "prisma"
+      },
+      "authentication": {
+        "strategy": "none",
+        "authorization": "authenticated",
+        "roles": [
+          "USER",
+          "ADMIN"
+        ],
+        "registrationRole": "USER"
+      },
+      "cloud": "firebase",
+      "storage": {
+        "provider": "none",
+        "hashing": true,
+        "versioning": true,
+        "maxUploadBytes": 5242880
+      },
+      "ai": {
+        "enabled": false,
+        "type": "training-inference",
+        "demonstrations": [
+          "anomaly",
+          "regression",
+          "baseline"
+        ],
+        "jupyter": false,
+        "matplotlib": false
+      },
+      "additionalApi": false,
+      "blockchain": {
+        "enabled": false,
+        "template": "registry"
+      },
+      "ports": {
+        "frontend": 5173,
+        "backend": 5000,
+        "ai": 8000,
+        "additionalApi": 8001,
+        "blockchain": 8545,
+        "mongodb": 27017,
+        "postgresql": 5432,
+        "mobile": 8081
+      },
+      "testing": "standard",
+      "docker": "none",
+      "documentation": "developer",
+      "research": false,
+      "github": {
+        "actions": false,
+        "init": false,
+        "commit": false,
+        "create": false,
+        "push": false,
+        "visibility": "private",
+        "codeowners": false
+      },
+      "editor": {
+        "open": false,
+        "installExtensions": false
+      },
+      "deployment": [],
+      "services": [
+        {
+          "id": "front",
+          "directory": "client",
+          "runtime": "node",
+          "port": 5173
+        },
+        {
+          "id": "back",
+          "directory": "server",
+          "runtime": "node",
+          "port": 5000
+        }
+      ]
+    }
+  }
+]

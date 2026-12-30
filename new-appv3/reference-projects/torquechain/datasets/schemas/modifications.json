@@ -1,0 +1,19 @@
+{
+  "name": "modifications.csv",
+  "version": "demo-1",
+  "columns": [
+    "modification_id",
+    "vehicle_id",
+    "configuration_id",
+    "category",
+    "installed_at",
+    "data_source"
+  ],
+  "sourceClassification": [
+    "SIMULATED",
+    "SAMPLE",
+    "PUBLIC",
+    "PRIVATE"
+  ],
+  "notes": "Keep identifiers and units explicit."
+}

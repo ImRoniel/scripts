@@ -1,0 +1,15 @@
+[
+  {
+    "testIdentifier": "V3-050",
+    "configurationIdentifier": "torquechain",
+    "description": "Root dev:all starts and shuts down all four real service process groups",
+    "expectedOutcome": "All ports become live, then all become free after SIGINT",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live host processes and local MongoDB",
+    "actualOutcome": "All four ports opened and closed after root interruption"
+  }
+]

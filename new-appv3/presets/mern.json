@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "preset": "mern",
+  "frontend": {
+    "framework": "react"
+  },
+  "backend": {
+    "framework": "express"
+  },
+  "database": {
+    "engine": "mongodb"
+  }
+}

@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {gzipSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
+import {home} from '../core/util.mjs';
+const inputs=['newapp.sh','.gitignore','core','generators','templates','presets','registry','scripts','tests','docs','reference-projects','baseline/newapp-v2.sh','README.md','CHANGELOG.md','package.json'];
+const archive=execFileSync('tar',['--sort=name','--mtime=@0','--owner=0','--group=0','--numeric-owner','--exclude=templates/torquechain/project-management/master-extracted.txt','--exclude=node_modules','--exclude=.venv','--exclude=__pycache__','--exclude=.env','--exclude=*.log','-cf','-',...inputs],{cwd:home,maxBuffer:120*1024*1024});
+const compressed=gzipSync(archive,{level:9});fs.mkdirSync(path.join(home,'dist'),{recursive:true});
+fs.writeFileSync(path.join(home,'dist/newapp-v3-source.tar.gz'),compressed);
+const files=['newapp.sh','newapp-v3-source.tar.gz'];fs.writeFileSync(path.join(home,'dist/SHA256SUMS'),files.map(filename=>createHash('sha256').update(fs.readFileSync(path.join(home,'dist',filename))).digest('hex')+'  '+filename).join('\n')+'\n');
+console.log('Packaged source, reports and clean reference without dependency trees, local env files or supplied private master document.');

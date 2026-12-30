@@ -1,0 +1,15 @@
+[
+  {
+    "testIdentifier": "V3-018",
+    "configurationIdentifier": "torquechain",
+    "description": "Supabase SDK storage adapter against private isolated HTTP provider fixture",
+    "expectedOutcome": "Upload/download, path validation, public bucket rejection, unconfigured state",
+    "actualOutcome": "All assertions passed",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "External provider replaced by explicitly isolated HTTP test double; actual Supabase SDK used"
+  }
+]

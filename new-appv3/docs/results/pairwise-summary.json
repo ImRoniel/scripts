@@ -1,0 +1,23 @@
+{
+  "scope": "Exact pair coverage of valid legacy/service topology axes, not all V3 feature dimensions",
+  "axes": [
+    "frontend",
+    "language",
+    "styling",
+    "mobile",
+    "backend",
+    "database",
+    "prisma",
+    "cloud",
+    "additionalApi",
+    "ai",
+    "chain"
+  ],
+  "validCandidateConfigurations": 3582,
+  "feasiblePairs": 299,
+  "pairsCoveredByCompletedRuntimeCases": 299,
+  "plannedPairsCovered": 299,
+  "selectedSupplementalCases": 8,
+  "remainingRuntimeCases": [],
+  "runtimeComplete": true
+}

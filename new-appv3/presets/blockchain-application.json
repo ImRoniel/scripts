@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "preset": "blockchain-application",
+  "project": {
+    "architecture": "independent-services"
+  },
+  "backend": {
+    "framework": "express"
+  },
+  "blockchain": {
+    "enabled": true
+  }
+}

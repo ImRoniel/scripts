@@ -1,0 +1,9 @@
+node_modules
+.venv
+dist
+artifacts
+cache
+newapp.config.json
+*.csv
+package-lock.json
+models

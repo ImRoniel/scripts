@@ -1,0 +1,812 @@
+[
+  {
+    "id": "TC-001",
+    "title": "Scope",
+    "storyPoints": 3,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [],
+    "acceptanceCriteria": "Map six objectives and exclusions to testable requirements."
+  },
+  {
+    "id": "TC-002",
+    "title": "Literature",
+    "storyPoints": 5,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [],
+    "acceptanceCriteria": "Record sources, overlaps and defensible gaps."
+  },
+  {
+    "id": "TC-003",
+    "title": "Monorepo",
+    "storyPoints": 3,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [],
+    "acceptanceCriteria": "Create web, API, AI, chain and docs folders."
+  },
+  {
+    "id": "TC-004",
+    "title": "Environment",
+    "storyPoints": 3,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-003"
+    ],
+    "acceptanceCriteria": "All members reproduce setup and run smoke tests."
+  },
+  {
+    "id": "TC-005",
+    "title": "Database design",
+    "storyPoints": 5,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-001"
+    ],
+    "acceptanceCriteria": "Review ERD, ownership, stores and diagrams."
+  },
+  {
+    "id": "TC-006",
+    "title": "Wireframes",
+    "storyPoints": 5,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-001"
+    ],
+    "acceptanceCriteria": "Cover four roles and core workflows."
+  },
+  {
+    "id": "TC-007",
+    "title": "Hardhat trial",
+    "storyPoints": 5,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-003"
+    ],
+    "acceptanceCriteria": "Register a file and distinguish altered bytes."
+  },
+  {
+    "id": "TC-008",
+    "title": "Dataset review",
+    "storyPoints": 5,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [],
+    "acceptanceCriteria": "Inspect schema and rights or demonstrate a simulation fallback."
+  },
+  {
+    "id": "TC-009",
+    "title": "AI trial",
+    "storyPoints": 5,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-008"
+    ],
+    "acceptanceCriteria": "Reproduce anomaly scores with a fixed seed."
+  },
+  {
+    "id": "TC-010",
+    "title": "React shell",
+    "storyPoints": 3,
+    "sprint": 1,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-003",
+      "TC-006"
+    ],
+    "acceptanceCriteria": "Navigate responsive pages without runtime errors."
+  },
+  {
+    "id": "TC-011",
+    "title": "MongoDB",
+    "storyPoints": 3,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-004",
+      "TC-005"
+    ],
+    "acceptanceCriteria": "Connect to test DB and verify required indexes."
+  },
+  {
+    "id": "TC-012",
+    "title": "Authentication",
+    "storyPoints": 5,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-011"
+    ],
+    "acceptanceCriteria": "Hash passwords, reject duplicates and invalidate logout sessions."
+  },
+  {
+    "id": "TC-013",
+    "title": "Role checks",
+    "storyPoints": 5,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-012",
+      "TC-015"
+    ],
+    "acceptanceCriteria": "Build TC-015 first. Implement basic grant and revoke. Deny cross-vehicle reads and writes."
+  },
+  {
+    "id": "TC-014",
+    "title": "Sign-in screens",
+    "storyPoints": 3,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-010"
+    ],
+    "acceptanceCriteria": "Show validation, errors and loading feedback."
+  },
+  {
+    "id": "TC-015",
+    "title": "Vehicle API",
+    "storyPoints": 5,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-011",
+      "TC-012"
+    ],
+    "acceptanceCriteria": "Owner creates, reads, updates and archives a vehicle with baseline."
+  },
+  {
+    "id": "TC-016",
+    "title": "Passport UI",
+    "storyPoints": 5,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-010",
+      "TC-015"
+    ],
+    "acceptanceCriteria": "Display the correct vehicle and authorized history."
+  },
+  {
+    "id": "TC-017",
+    "title": "Parts API",
+    "storyPoints": 5,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-013",
+      "TC-015"
+    ],
+    "acceptanceCriteria": "Record installation and removal without losing history."
+  },
+  {
+    "id": "TC-018",
+    "title": "Versioning",
+    "storyPoints": 5,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-017"
+    ],
+    "acceptanceCriteria": "Create a new setup on change and preserve prior snapshots."
+  },
+  {
+    "id": "TC-019",
+    "title": "Timeline",
+    "storyPoints": 5,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-016",
+      "TC-018"
+    ],
+    "acceptanceCriteria": "Display ordered changes and open historical setups."
+  },
+  {
+    "id": "TC-020",
+    "title": "Standard data",
+    "storyPoints": 8,
+    "sprint": 2,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-008",
+      "TC-009"
+    ],
+    "acceptanceCriteria": "Rebuild runs with source, units, IDs and validation checks."
+  },
+  {
+    "id": "TC-021",
+    "title": "ECU API",
+    "storyPoints": 5,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-013",
+      "TC-018"
+    ],
+    "acceptanceCriteria": "Link tuner revisions to new configurations."
+  },
+  {
+    "id": "TC-022",
+    "title": "ECU screen",
+    "storyPoints": 3,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-021"
+    ],
+    "acceptanceCriteria": "Show authorized versions and their dates."
+  },
+  {
+    "id": "TC-023",
+    "title": "File storage",
+    "storyPoints": 3,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-011"
+    ],
+    "acceptanceCriteria": "Deny anonymous reads and verify authorized retrieval."
+  },
+  {
+    "id": "TC-024",
+    "title": "Upload checks",
+    "storyPoints": 5,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-013",
+      "TC-023"
+    ],
+    "acceptanceCriteria": "Reject invalid type or size and store approved originals."
+  },
+  {
+    "id": "TC-025",
+    "title": "SHA-256",
+    "storyPoints": 3,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-024"
+    ],
+    "acceptanceCriteria": "Equal bytes match. Altered test copies differ."
+  },
+  {
+    "id": "TC-026",
+    "title": "Contract",
+    "storyPoints": 5,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-007"
+    ],
+    "acceptanceCriteria": "Reject overwrites and unauthorized registrations."
+  },
+  {
+    "id": "TC-027",
+    "title": "Ethers integration",
+    "storyPoints": 5,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-025",
+      "TC-026"
+    ],
+    "acceptanceCriteria": "Save confirmed receipt, chain and contract against the correct file."
+  },
+  {
+    "id": "TC-028",
+    "title": "Verify and retry",
+    "storyPoints": 5,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-027"
+    ],
+    "acceptanceCriteria": "Distinguish all five outcomes and prevent duplicate retries."
+  },
+  {
+    "id": "TC-029",
+    "title": "Evidence UI",
+    "storyPoints": 5,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-024",
+      "TC-028"
+    ],
+    "acceptanceCriteria": "Display status, timestamp and transaction when available."
+  },
+  {
+    "id": "TC-030",
+    "title": "Label anomalies",
+    "storyPoints": 8,
+    "sprint": 3,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-020"
+    ],
+    "acceptanceCriteria": "Reproduce injected faults and isolate labels from inputs."
+  },
+  {
+    "id": "TC-031",
+    "title": "CSV import",
+    "storyPoints": 5,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-018",
+      "TC-020"
+    ],
+    "acceptanceCriteria": "Attach validated rows to the selected setup."
+  },
+  {
+    "id": "TC-032",
+    "title": "Measurement checks",
+    "storyPoints": 3,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-031"
+    ],
+    "acceptanceCriteria": "Identify bad rows and incompatible units."
+  },
+  {
+    "id": "TC-033",
+    "title": "Comparison API",
+    "storyPoints": 5,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-032"
+    ],
+    "acceptanceCriteria": "Match hand calculations and handle a zero baseline."
+  },
+  {
+    "id": "TC-034",
+    "title": "Dyno charts",
+    "storyPoints": 5,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-031"
+    ],
+    "acceptanceCriteria": "Render labeled RPM, horsepower and torque series."
+  },
+  {
+    "id": "TC-035",
+    "title": "Comparison UI",
+    "storyPoints": 5,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-033",
+      "TC-034"
+    ],
+    "acceptanceCriteria": "Overlay compatible runs and warn on incompatible inputs."
+  },
+  {
+    "id": "TC-036",
+    "title": "Baseline",
+    "storyPoints": 3,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-030"
+    ],
+    "acceptanceCriteria": "Reproduce median deviation results on grouped runs."
+  },
+  {
+    "id": "TC-037",
+    "title": "Isolation Forest",
+    "storyPoints": 8,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-030",
+      "TC-036"
+    ],
+    "acceptanceCriteria": "Lock threshold before scoring unseen runs and retain metrics."
+  },
+  {
+    "id": "TC-038",
+    "title": "Regression",
+    "storyPoints": 3,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-020"
+    ],
+    "acceptanceCriteria": "Estimate eligible trends and reject insufficient data."
+  },
+  {
+    "id": "TC-039",
+    "title": "FastAPI",
+    "storyPoints": 5,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-037",
+      "TC-038"
+    ],
+    "acceptanceCriteria": "Validate inputs and return structured, versioned scores."
+  },
+  {
+    "id": "TC-040",
+    "title": "AI integration",
+    "storyPoints": 5,
+    "sprint": 4,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-033",
+      "TC-039"
+    ],
+    "acceptanceCriteria": "Persist authorized results and handle timeouts."
+  },
+  {
+    "id": "TC-041",
+    "title": "Insights UI",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-035",
+      "TC-040"
+    ],
+    "acceptanceCriteria": "Show flagged range, trend and limits without diagnosis."
+  },
+  {
+    "id": "TC-042",
+    "title": "PDF report",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-028",
+      "TC-033",
+      "TC-040"
+    ],
+    "acceptanceCriteria": "Match history, verification and results to source records."
+  },
+  {
+    "id": "TC-043",
+    "title": "Grant lifecycle",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-013",
+      "TC-015"
+    ],
+    "acceptanceCriteria": "Test expiration, duplicate grants and immediate revocation."
+  },
+  {
+    "id": "TC-044",
+    "title": "Permission screens",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-043"
+    ],
+    "acceptanceCriteria": "Owners manage grants and admins manage accounts within scope."
+  },
+  {
+    "id": "TC-045",
+    "title": "Audit events",
+    "storyPoints": 3,
+    "sprint": 5,
+    "priority": "P1",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-013"
+    ],
+    "acceptanceCriteria": "Log sensitive operations with secrets excluded."
+  },
+  {
+    "id": "TC-046",
+    "title": "Model report",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-037",
+      "TC-038"
+    ],
+    "acceptanceCriteria": "Document sources, splits, parameters, metrics and limitations."
+  },
+  {
+    "id": "TC-047",
+    "title": "Test scripts",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-028",
+      "TC-040"
+    ],
+    "acceptanceCriteria": "Cover six objectives and all roles with fixtures."
+  },
+  {
+    "id": "TC-048",
+    "title": "Staging",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-040",
+      "TC-042"
+    ],
+    "acceptanceCriteria": "Verify API, storage, database and AI connectivity."
+  },
+  {
+    "id": "TC-049",
+    "title": "Public testnet",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P1",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-027"
+    ],
+    "acceptanceCriteria": "Confirm a demo transaction or record the blocker and retain local evidence."
+  },
+  {
+    "id": "TC-050",
+    "title": "MVP review",
+    "storyPoints": 5,
+    "sprint": 5,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-041",
+      "TC-042",
+      "TC-043",
+      "TC-044",
+      "TC-045",
+      "TC-046",
+      "TC-047",
+      "TC-048"
+    ],
+    "acceptanceCriteria": "Pass core journeys, classify defects and freeze features."
+  },
+  {
+    "id": "TC-051",
+    "title": "Functional QA",
+    "storyPoints": 5,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-050"
+    ],
+    "acceptanceCriteria": "Record pass or fail evidence for every objective."
+  },
+  {
+    "id": "TC-052",
+    "title": "User evaluation",
+    "storyPoints": 5,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-050"
+    ],
+    "acceptanceCriteria": "Observe approved tasks and record anonymized feedback."
+  },
+  {
+    "id": "TC-053",
+    "title": "Integrity QA",
+    "storyPoints": 5,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M3",
+    "assignee": null,
+    "dependencies": [
+      "TC-050"
+    ],
+    "acceptanceCriteria": "Deny forbidden actions and reproduce alteration checks."
+  },
+  {
+    "id": "TC-054",
+    "title": "Final metrics",
+    "storyPoints": 5,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-046"
+    ],
+    "acceptanceCriteria": "Reproduce results separately by dataset source."
+  },
+  {
+    "id": "TC-055",
+    "title": "Release fixes",
+    "storyPoints": 8,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-051",
+      "TC-052",
+      "TC-053"
+    ],
+    "acceptanceCriteria": "Close and retest all release-blocking defects."
+  },
+  {
+    "id": "TC-056",
+    "title": "User manual",
+    "storyPoints": 5,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-050"
+    ],
+    "acceptanceCriteria": "Verify illustrated steps for all supported roles."
+  },
+  {
+    "id": "TC-057",
+    "title": "Manuscript",
+    "storyPoints": 8,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M4",
+    "assignee": null,
+    "dependencies": [
+      "TC-052",
+      "TC-054"
+    ],
+    "acceptanceCriteria": "Reconcile claims, findings and limitations with the build."
+  },
+  {
+    "id": "TC-058",
+    "title": "Recovery guide",
+    "storyPoints": 3,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-048"
+    ],
+    "acceptanceCriteria": "Rehearse installation, backup and restoration."
+  },
+  {
+    "id": "TC-059",
+    "title": "Defense demo",
+    "storyPoints": 5,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M2",
+    "assignee": null,
+    "dependencies": [
+      "TC-050"
+    ],
+    "acceptanceCriteria": "Rehearse the full journey and offline fallback."
+  },
+  {
+    "id": "TC-060",
+    "title": "Release archive",
+    "storyPoints": 3,
+    "sprint": 6,
+    "priority": "P0",
+    "memberPlaceholder": "M1",
+    "assignee": null,
+    "dependencies": [
+      "TC-055",
+      "TC-056",
+      "TC-057",
+      "TC-058",
+      "TC-059"
+    ],
+    "acceptanceCriteria": "Tag v1.0.0 with docs, safe fixtures, tests and release notes."
+  }
+]

@@ -1,0 +1,2243 @@
+[
+  {
+    "testIdentifier": "V3-001",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Preset selection",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "PRESET-torquechain: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "CLI generation and preset schema",
+    "evidence": [
+      "PRESET-torquechain"
+    ]
+  },
+  {
+    "testIdentifier": "V3-002",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Preset customization",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-005: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Explicit CLI selection override and round-trip",
+    "evidence": [
+      "V3-005"
+    ]
+  },
+  {
+    "testIdentifier": "V3-003",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Configuration export",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-003: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Exported JSON and import equality",
+    "evidence": [
+      "V3-003"
+    ]
+  },
+  {
+    "testIdentifier": "V3-004",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Configuration import",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-003: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Validated import",
+    "evidence": [
+      "V3-003"
+    ]
+  },
+  {
+    "testIdentifier": "V3-005",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Configuration round-trip",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-005: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Normalized technology selections",
+    "evidence": [
+      "V3-005"
+    ]
+  },
+  {
+    "testIdentifier": "V3-006",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Invalid configuration rejection",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-006: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Unknown keys and conflicting selections",
+    "evidence": [
+      "V3-006"
+    ]
+  },
+  {
+    "testIdentifier": "V3-007",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Dry-run without filesystem changes",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-007: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Filesystem snapshot and no installation",
+    "evidence": [
+      "V3-007"
+    ]
+  },
+  {
+    "testIdentifier": "V3-008",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Noninteractive generation",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-008: PASS; V2-044: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Successful generation and missing-name rejection",
+    "evidence": [
+      "V3-008",
+      "V2-044"
+    ]
+  },
+  {
+    "testIdentifier": "V3-009",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Environment doctor",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-009: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Selection-specific diagnostics",
+    "evidence": [
+      "V3-009"
+    ]
+  },
+  {
+    "testIdentifier": "V3-010",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Express TypeScript build",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A02: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real compiler",
+    "evidence": [
+      "TC-A02"
+    ]
+  },
+  {
+    "testIdentifier": "V3-011",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "shadcn/ui integration",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "RUNTIME-PRESET-modern-react-check: PASS; TC-A01: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Local editable shadcn-compatible component, configuration and production build; not full component catalog",
+    "evidence": [
+      "RUNTIME-PRESET-modern-react-check",
+      "TC-A01"
+    ]
+  },
+  {
+    "testIdentifier": "V3-012",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "React Router",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "BROWSER-AUTH-react: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real browser navigation",
+    "evidence": [
+      "BROWSER-AUTH-react"
+    ]
+  },
+  {
+    "testIdentifier": "V3-013",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Apache ECharts",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "BROWSER-01: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Chromium canvas and responsive layout",
+    "evidence": [
+      "BROWSER-01"
+    ]
+  },
+  {
+    "testIdentifier": "V3-014",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Session authentication",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-014-016: PASS; BROWSER-AUTH-react: PASS; BROWSER-AUTH-vue: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live database and browser flows",
+    "evidence": [
+      "V3-014-016",
+      "BROWSER-AUTH-react",
+      "BROWSER-AUTH-vue"
+    ]
+  },
+  {
+    "testIdentifier": "V3-015",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Role authorization",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-014-016: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Backend enforcement",
+    "evidence": [
+      "V3-014-016"
+    ]
+  },
+  {
+    "testIdentifier": "V3-016",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Resource access grant",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-014-016: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Grant, expiry, revocation and read-only registration denial",
+    "evidence": [
+      "V3-014-016"
+    ]
+  },
+  {
+    "testIdentifier": "V3-017",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Local private file storage",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A10: PASS; TC-A09: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Authorized upload and unauthorized access denial",
+    "evidence": [
+      "TC-A10",
+      "TC-A09"
+    ]
+  },
+  {
+    "testIdentifier": "V3-018",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Supabase storage adapter",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-018: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Actual SDK with isolated HTTP provider fixture; no live cloud account",
+    "evidence": [
+      "V3-018"
+    ]
+  },
+  {
+    "testIdentifier": "V3-019",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Express and independent FastAPI",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-019: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Both real processes respond simultaneously",
+    "evidence": [
+      "V3-019"
+    ]
+  },
+  {
+    "testIdentifier": "V3-020",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "AI workspace generation",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "PRESET-ai-application: PASS; RUNTIME-PRESET-ai-application-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation and installed component checks",
+    "evidence": [
+      "PRESET-ai-application",
+      "RUNTIME-PRESET-ai-application-check"
+    ]
+  },
+  {
+    "testIdentifier": "V3-021",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "ML training demonstration",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "AI-TRAIN: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Reproducible synthetic data only",
+    "evidence": [
+      "AI-TRAIN"
+    ]
+  },
+  {
+    "testIdentifier": "V3-022",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Inference API",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A15: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real independent service requests",
+    "evidence": [
+      "TC-A15"
+    ]
+  },
+  {
+    "testIdentifier": "V3-023",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Statistical baseline",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A03: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "MAD unit checks in installed Python environment",
+    "evidence": [
+      "TC-A03"
+    ]
+  },
+  {
+    "testIdentifier": "V3-024",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Dataset validation",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A15: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Synthetic schema validation and rejection tests",
+    "evidence": [
+      "TC-A15"
+    ]
+  },
+  {
+    "testIdentifier": "V3-025",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Hardhat compilation",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A04: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Local pinned compiler",
+    "evidence": [
+      "TC-A04"
+    ]
+  },
+  {
+    "testIdentifier": "V3-026",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Local contract deployment",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A05: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Actual local network; no public network",
+    "evidence": [
+      "TC-A05"
+    ]
+  },
+  {
+    "testIdentifier": "V3-027",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Fingerprint registration",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A12: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Receipt and retry-safe repeat",
+    "evidence": [
+      "TC-A12"
+    ]
+  },
+  {
+    "testIdentifier": "V3-028",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Unchanged document verification",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A13: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Actual local chain",
+    "evidence": [
+      "TC-A13"
+    ]
+  },
+  {
+    "testIdentifier": "V3-029",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Altered document detection",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A14: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Actual local chain",
+    "evidence": [
+      "TC-A14"
+    ]
+  },
+  {
+    "testIdentifier": "V3-030",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Duplicate identifier rejection",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "CHAIN-01: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Contract transaction rejection",
+    "evidence": [
+      "CHAIN-01"
+    ]
+  },
+  {
+    "testIdentifier": "V3-031",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Unauthorized registrar rejection",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "CHAIN-01: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Contract transaction rejection",
+    "evidence": [
+      "CHAIN-01"
+    ]
+  },
+  {
+    "testIdentifier": "V3-032",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Blockchain unavailable handling",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A17: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Stopped actual service",
+    "evidence": [
+      "TC-A17"
+    ]
+  },
+  {
+    "testIdentifier": "V3-033",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "AI unavailable handling",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A18: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Stopped actual service",
+    "evidence": [
+      "TC-A18"
+    ]
+  },
+  {
+    "testIdentifier": "V3-034",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Multi-service Docker configuration",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A20: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Docker Compose config command",
+    "evidence": [
+      "TC-A20"
+    ]
+  },
+  {
+    "testIdentifier": "V3-035",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Container communication",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "DOCKER-04: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Actual generated images and service DNS",
+    "evidence": [
+      "DOCKER-04"
+    ]
+  },
+  {
+    "testIdentifier": "V3-036",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Multi-service CI validation",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-036: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Local workflow structure and database wiring; not hosted execution",
+    "evidence": [
+      "V3-036"
+    ]
+  },
+  {
+    "testIdentifier": "V3-037",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Documentation generation",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-037: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Reference scripts agree with README; not complete capstone documentation",
+    "evidence": [
+      "V3-037"
+    ]
+  },
+  {
+    "testIdentifier": "V3-038",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Conditional commands",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-001: PASS; V2-012: PASS; V2-013: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Every generation case asserts selected and disabled service commands",
+    "evidence": [
+      "V2-001",
+      "V2-012",
+      "V2-013"
+    ]
+  },
+  {
+    "testIdentifier": "V3-039",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Port collision handling",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-039: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Duplicate active ports rejected",
+    "evidence": [
+      "V3-039"
+    ]
+  },
+  {
+    "testIdentifier": "V3-040",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "TorqueChain preset",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "TC-A01: PASS; TC-A06: PASS; TC-A10: PASS; TC-A12: PASS; TC-A15: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Technical foundation only; domain modules remain separate capstone work",
+    "evidence": [
+      "TC-A01",
+      "TC-A06",
+      "TC-A10",
+      "TC-A12",
+      "TC-A15"
+    ]
+  },
+  {
+    "testIdentifier": "V3-041",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Second clean workspace",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-041: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Independent setup/venv and component checks",
+    "evidence": [
+      "V3-041"
+    ]
+  },
+  {
+    "testIdentifier": "V3-042",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Standalone distribution",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-042: PASS; DIST-01: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Sourced/direct generation and reproducible embedded resources",
+    "evidence": [
+      "V3-042",
+      "DIST-01"
+    ]
+  },
+  {
+    "testIdentifier": "V3-043",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "GitHub templates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "PRESET-torquechain: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generated artifacts; no remote publishing",
+    "evidence": [
+      "PRESET-torquechain"
+    ]
+  },
+  {
+    "testIdentifier": "V3-044",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Project-management integrity",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-044: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "60 original issues, 285 points, dependency order and cycles",
+    "evidence": [
+      "V3-044"
+    ]
+  },
+  {
+    "testIdentifier": "V3-045",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Existing destination rejection",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-042: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Directory and dangling symlink rejection",
+    "evidence": [
+      "V2-042"
+    ]
+  },
+  {
+    "testIdentifier": "V3-046",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Interrupted installation",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-046: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Isolated command double sends interrupt; source preserved",
+    "evidence": [
+      "V3-046"
+    ]
+  },
+  {
+    "testIdentifier": "V3-047",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Secret exclusion",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-047: PASS; TC-A21: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Ignore rules and example values; no real credentials committed",
+    "evidence": [
+      "V3-047",
+      "TC-A21"
+    ]
+  },
+  {
+    "testIdentifier": "V3-048",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Incompatible frameworks",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-006: PASS; V3-051: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "React/Vue compatibility validation",
+    "evidence": [
+      "V3-006",
+      "V3-051"
+    ]
+  },
+  {
+    "testIdentifier": "V3-049",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Disabled service command exclusion",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-001: PASS; V2-012: PASS; V2-013: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Conditional script assertions across generated cases",
+    "evidence": [
+      "V2-001",
+      "V2-012",
+      "V2-013"
+    ]
+  },
+  {
+    "testIdentifier": "V3-050",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "Full application shutdown",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V3-050: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Real four-service process-group startup and SIGINT cleanup",
+    "evidence": [
+      "V3-050"
+    ]
+  },
+  {
+    "testIdentifier": "V2-001",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-001: React only validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-001: PASS; RUNTIME-V2-001-setup: PASS; RUNTIME-V2-001-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-001",
+      "RUNTIME-V2-001-setup",
+      "RUNTIME-V2-001-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-002",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-002: Vue only validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-002: PASS; RUNTIME-V2-002-setup: PASS; RUNTIME-V2-002-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-002",
+      "RUNTIME-V2-002-setup",
+      "RUNTIME-V2-002-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-003",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-003: React JavaScript validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-003: PASS; RUNTIME-V2-003-setup: PASS; RUNTIME-V2-003-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-003",
+      "RUNTIME-V2-003-setup",
+      "RUNTIME-V2-003-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-004",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-004: React TypeScript validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-004: PASS; RUNTIME-V2-004-setup: PASS; RUNTIME-V2-004-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-004",
+      "RUNTIME-V2-004-setup",
+      "RUNTIME-V2-004-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-005",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-005: Vue JavaScript validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-005: PASS; RUNTIME-V2-005-setup: PASS; RUNTIME-V2-005-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-005",
+      "RUNTIME-V2-005-setup",
+      "RUNTIME-V2-005-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-006",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-006: Vue TypeScript validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-006: PASS; RUNTIME-V2-006-setup: PASS; RUNTIME-V2-006-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-006",
+      "RUNTIME-V2-006-setup",
+      "RUNTIME-V2-006-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-007",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-007: React Tailwind validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-007: PASS; RUNTIME-V2-007-setup: PASS; RUNTIME-V2-007-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-007",
+      "RUNTIME-V2-007-setup",
+      "RUNTIME-V2-007-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-008",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-008: Vue Tailwind validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-008: PASS; RUNTIME-V2-008-setup: PASS; RUNTIME-V2-008-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-008",
+      "RUNTIME-V2-008-setup",
+      "RUNTIME-V2-008-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-009",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-009: Expo only validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-009: PASS; RUNTIME-V2-009-setup: PASS; RUNTIME-V2-009-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-009",
+      "RUNTIME-V2-009-setup",
+      "RUNTIME-V2-009-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-010",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-010: React and Expo validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-010: PASS; RUNTIME-V2-010-setup: PASS; RUNTIME-V2-010-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-010",
+      "RUNTIME-V2-010-setup",
+      "RUNTIME-V2-010-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-011",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-011: Vue and Expo validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-011: PASS; RUNTIME-V2-011-setup: PASS; RUNTIME-V2-011-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-011",
+      "RUNTIME-V2-011-setup",
+      "RUNTIME-V2-011-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-012",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-012: Express only validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-012: PASS; RUNTIME-V2-012-setup: PASS; RUNTIME-V2-012-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-012",
+      "RUNTIME-V2-012-setup",
+      "RUNTIME-V2-012-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-013",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-013: FastAPI only validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-013: PASS; RUNTIME-V2-013-setup: PASS; RUNTIME-V2-013-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-013",
+      "RUNTIME-V2-013-setup",
+      "RUNTIME-V2-013-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-014",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-014: Express MongoDB validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-014: PASS; RUNTIME-V2-014-setup: PASS; RUNTIME-V2-014-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-014",
+      "RUNTIME-V2-014-setup",
+      "RUNTIME-V2-014-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-015",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-015: Express PostgreSQL pg validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-015: PASS; RUNTIME-V2-015-setup: PASS; RUNTIME-V2-015-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-015",
+      "RUNTIME-V2-015-setup",
+      "RUNTIME-V2-015-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-016",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-016: Express PostgreSQL Prisma validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-016: PASS; RUNTIME-V2-016-setup: PASS; RUNTIME-V2-016-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-016",
+      "RUNTIME-V2-016-setup",
+      "RUNTIME-V2-016-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-017",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-017: FastAPI MongoDB validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-017: PASS; RUNTIME-V2-017-setup: PASS; RUNTIME-V2-017-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-017",
+      "RUNTIME-V2-017-setup",
+      "RUNTIME-V2-017-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-018",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-018: FastAPI PostgreSQL validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-018: PASS; RUNTIME-V2-018-setup: PASS; RUNTIME-V2-018-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-018",
+      "RUNTIME-V2-018-setup",
+      "RUNTIME-V2-018-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-019",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-019: React Express MongoDB validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-019: PASS; RUNTIME-V2-019-setup: PASS; RUNTIME-V2-019-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-019",
+      "RUNTIME-V2-019-setup",
+      "RUNTIME-V2-019-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-020",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-020: React Express PostgreSQL validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-020: PASS; RUNTIME-V2-020-setup: PASS; RUNTIME-V2-020-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-020",
+      "RUNTIME-V2-020-setup",
+      "RUNTIME-V2-020-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-021",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-021: React FastAPI MongoDB validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-021: PASS; RUNTIME-V2-021-setup: PASS; RUNTIME-V2-021-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-021",
+      "RUNTIME-V2-021-setup",
+      "RUNTIME-V2-021-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-022",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-022: React FastAPI PostgreSQL validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-022: PASS; RUNTIME-V2-022-setup: PASS; RUNTIME-V2-022-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-022",
+      "RUNTIME-V2-022-setup",
+      "RUNTIME-V2-022-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-023",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-023: Vue Express MongoDB validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-023: PASS; RUNTIME-V2-023-setup: PASS; RUNTIME-V2-023-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-023",
+      "RUNTIME-V2-023-setup",
+      "RUNTIME-V2-023-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-024",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-024: Vue FastAPI PostgreSQL validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-024: PASS; RUNTIME-V2-024-setup: PASS; RUNTIME-V2-024-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-024",
+      "RUNTIME-V2-024-setup",
+      "RUNTIME-V2-024-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-025",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-025: Mobile Express validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-025: PASS; RUNTIME-V2-025-setup: PASS; RUNTIME-V2-025-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-025",
+      "RUNTIME-V2-025-setup",
+      "RUNTIME-V2-025-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-026",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-026: Mobile FastAPI validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-026: PASS; RUNTIME-V2-026-setup: PASS; RUNTIME-V2-026-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-026",
+      "RUNTIME-V2-026-setup",
+      "RUNTIME-V2-026-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-027",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-027: Web mobile Express validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-027: PASS; RUNTIME-V2-027-setup: PASS; RUNTIME-V2-027-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-027",
+      "RUNTIME-V2-027-setup",
+      "RUNTIME-V2-027-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-028",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-028: Web mobile FastAPI validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-028: PASS; RUNTIME-V2-028-setup: PASS; RUNTIME-V2-028-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-028",
+      "RUNTIME-V2-028-setup",
+      "RUNTIME-V2-028-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-029",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-029: Supabase web validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-029: PASS; RUNTIME-V2-029-setup: PASS; RUNTIME-V2-029-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-029",
+      "RUNTIME-V2-029-setup",
+      "RUNTIME-V2-029-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-030",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-030: Firebase web validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-030: PASS; RUNTIME-V2-030-setup: PASS; RUNTIME-V2-030-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-030",
+      "RUNTIME-V2-030-setup",
+      "RUNTIME-V2-030-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-031",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-031: Supabase mobile validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-031: PASS; RUNTIME-V2-031-setup: PASS; RUNTIME-V2-031-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-031",
+      "RUNTIME-V2-031-setup",
+      "RUNTIME-V2-031-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-032",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-032: Firebase mobile validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-032: PASS; RUNTIME-V2-032-setup: PASS; RUNTIME-V2-032-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-032",
+      "RUNTIME-V2-032-setup",
+      "RUNTIME-V2-032-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-033",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-033: Docker MongoDB validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-033: PASS; RUNTIME-V2-033-setup: PASS; RUNTIME-V2-033-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-033",
+      "RUNTIME-V2-033-setup",
+      "RUNTIME-V2-033-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-034",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-034: Docker PostgreSQL validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-034: PASS; RUNTIME-V2-034-setup: PASS; RUNTIME-V2-034-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-034",
+      "RUNTIME-V2-034-setup",
+      "RUNTIME-V2-034-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-035",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-035: Express Docker validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-035: PASS; RUNTIME-V2-035-setup: PASS; RUNTIME-V2-035-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-035",
+      "RUNTIME-V2-035-setup",
+      "RUNTIME-V2-035-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-036",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-036: FastAPI Docker validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-036: PASS; RUNTIME-V2-036-setup: PASS; RUNTIME-V2-036-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-036",
+      "RUNTIME-V2-036-setup",
+      "RUNTIME-V2-036-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-037",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-037: Actions enabled validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-037: PASS; RUNTIME-V2-037-setup: PASS; RUNTIME-V2-037-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-037",
+      "RUNTIME-V2-037-setup",
+      "RUNTIME-V2-037-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-038",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-038: Actions disabled validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-038: PASS; RUNTIME-V2-038-setup: PASS; RUNTIME-V2-038-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-038",
+      "RUNTIME-V2-038-setup",
+      "RUNTIME-V2-038-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-039",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-039: Publishing disabled validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-039: PASS; RUNTIME-V2-039-setup: PASS; RUNTIME-V2-039-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-039",
+      "RUNTIME-V2-039-setup",
+      "RUNTIME-V2-039-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-040",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-040: Private repository selection validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-040: PASS; RUNTIME-V2-040-setup: PASS; RUNTIME-V2-040-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-040",
+      "RUNTIME-V2-040-setup",
+      "RUNTIME-V2-040-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-041",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-041: Public repository selection validates and generates",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-041: PASS; RUNTIME-V2-041-setup: PASS; RUNTIME-V2-041-check: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generation plus installed component checks; publishing behavior uses separate isolated command doubles",
+    "evidence": [
+      "V2-041",
+      "RUNTIME-V2-041-setup",
+      "RUNTIME-V2-041-check"
+    ]
+  },
+  {
+    "testIdentifier": "V2-042",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-042 existing destination and dangling symlink rejected",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-042: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-042"
+    ]
+  },
+  {
+    "testIdentifier": "V2-043",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-043 invalid names and shell injection rejected",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-043: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-043"
+    ]
+  },
+  {
+    "testIdentifier": "V2-044",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-044 parent directory with spaces",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-044: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-044"
+    ]
+  },
+  {
+    "testIdentifier": "V2-045",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-045 sourcing leaves shell options, cwd and traps intact; successful newapp enters output",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-045: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-045"
+    ]
+  },
+  {
+    "testIdentifier": "V2-046",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-046 direct invocation supports arguments",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-046: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-046"
+    ]
+  },
+  {
+    "testIdentifier": "V2-047",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-047 cancellation and EOF",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-047: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-047"
+    ]
+  },
+  {
+    "testIdentifier": "V2-048",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-048 optional tools are not required with no-install",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-048: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-048"
+    ]
+  },
+  {
+    "testIdentifier": "V2-049",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-049 failed installation preserves recovery source and never publishes",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-049: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-049"
+    ]
+  },
+  {
+    "testIdentifier": "V2-050",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-050 setup environment rerun preserves local edits and shares internal tokens",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-050: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-050"
+    ]
+  },
+  {
+    "testIdentifier": "V2-051",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-051 editor operations are opt-in and scoped to selected recommendations",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-051: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-051"
+    ]
+  },
+  {
+    "testIdentifier": "V2-052",
+    "configurationIdentifier": "requirement-traceability",
+    "description": "V2-052 sourced errors return control without changing caller state",
+    "expectedOutcome": "Linked checks pass within the stated scope",
+    "actualOutcome": "V2-052: PASS",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "generator": "3.0.0-alpha.1",
+      "node": "v22.23.3",
+      "npm": "12.2.0",
+      "python": "Python 3.14.4",
+      "docker": "29.1.3",
+      "dependencies": "registry/dependencies.json"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Generator safety/compatibility assertions; see original record for doubles",
+    "evidence": [
+      "V2-052"
+    ]
+  }
+]

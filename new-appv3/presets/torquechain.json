@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "preset": "torquechain",
+  "project": {
+    "description": "TorqueChain: A Blockchain-Based Automotive Modification Tracking and AI Performance Analytics System",
+    "architecture": "modular-services"
+  },
+  "frontend": {
+    "framework": "react",
+    "language": "typescript",
+    "styling": "tailwind",
+    "ui": "shadcn",
+    "router": true,
+    "forms": true,
+    "query": true,
+    "icons": true,
+    "charts": "echarts",
+    "starter": "dashboard-auth"
+  },
+  "backend": {
+    "framework": "express",
+    "language": "typescript",
+    "organization": "modular",
+    "apiPrefix": "/api/v1",
+    "openapi": true
+  },
+  "database": {
+    "engine": "mongodb"
+  },
+  "authentication": {
+    "strategy": "session",
+    "authorization": "grants",
+    "roles": [
+      "OWNER",
+      "TUNER",
+      "MECHANIC",
+      "ADMIN"
+    ],
+    "registrationRole": "OWNER"
+  },
+  "ai": {
+    "enabled": true
+  },
+  "blockchain": {
+    "enabled": true
+  },
+  "storage": {
+    "provider": "supabase"
+  },
+  "testing": "research",
+  "docker": "services",
+  "documentation": "academic",
+  "research": true,
+  "github": {
+    "actions": true
+  },
+  "deployment": [
+    "vercel",
+    "api",
+    "ai",
+    "atlas",
+    "supabase"
+  ]
+}

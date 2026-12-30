@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "preset": "pern",
+  "frontend": {
+    "framework": "react",
+    "language": "typescript"
+  },
+  "backend": {
+    "framework": "express",
+    "language": "typescript"
+  },
+  "database": {
+    "engine": "postgresql"
+  }
+}

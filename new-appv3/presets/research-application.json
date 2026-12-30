@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "preset": "research-application",
+  "project": {
+    "architecture": "independent-services"
+  },
+  "ai": {
+    "enabled": true
+  },
+  "research": true,
+  "testing": "research",
+  "documentation": "academic"
+}

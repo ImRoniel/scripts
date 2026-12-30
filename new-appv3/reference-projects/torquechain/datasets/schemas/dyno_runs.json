@@ -1,0 +1,22 @@
+{
+  "name": "dyno_runs.csv",
+  "version": "demo-1",
+  "columns": [
+    "run_id",
+    "vehicle_id",
+    "configuration_id",
+    "group_id",
+    "data_source",
+    "measurement_basis",
+    "correction_standard",
+    "test_conditions",
+    "dataset_version"
+  ],
+  "sourceClassification": [
+    "SIMULATED",
+    "SAMPLE",
+    "PUBLIC",
+    "PRIVATE"
+  ],
+  "notes": "Keep identifiers and units explicit."
+}

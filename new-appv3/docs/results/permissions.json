@@ -1,0 +1,15 @@
+[
+  {
+    "testIdentifier": "V3-014-016",
+    "configurationIdentifier": "torquechain",
+    "description": "Live persistent sessions, role boundaries, resource grants, expiry, revocation and public-role rejection",
+    "expectedOutcome": "Allowed requests succeed; forbidden requests fail",
+    "executionStatus": "PASS",
+    "dependencyVersions": {
+      "node": "v22.23.3"
+    },
+    "failureReason": null,
+    "mockedVersusLive": "Live Express and MongoDB; test roles assigned directly in isolated test database",
+    "actualOutcome": "RBAC and grants enforced on the backend; revoked/expired/administrative access denied"
+  }
+]

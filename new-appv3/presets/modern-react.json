@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "preset": "modern-react",
+  "frontend": {
+    "framework": "react",
+    "language": "typescript",
+    "styling": "tailwind",
+    "ui": "shadcn",
+    "router": true,
+    "forms": true,
+    "query": true,
+    "icons": true,
+    "starter": "dashboard"
+  }
+}
